@@ -1,0 +1,5162 @@
+[
+  {
+    "name": "Drummond / de Maisonneuve",
+    "lon": -73.576335310936,
+    "lat": 45.4996545106653
+  },
+  {
+    "name": "Ste-Catherine / Dézéry",
+    "lon": -73.5409998893738,
+    "lat": 45.5393850819617
+  },
+  {
+    "name": "Clark / Ontario",
+    "lon": -73.5668456554413,
+    "lat": 45.5105875097166
+  },
+  {
+    "name": "du Champ-de-Mars / Gosford",
+    "lon": -73.554008603096,
+    "lat": 45.5096552047207
+  },
+  {
+    "name": "Brittany / Ainsley",
+    "lon": -73.6500343680382,
+    "lat": 45.5258899180935
+  },
+  {
+    "name": "Ann / Wellington",
+    "lon": -73.5567659139633,
+    "lat": 45.4945203875443
+  },
+  {
+    "name": "Ste-Catherine / de Bullion",
+    "lon": -73.5628062486649,
+    "lat": 45.5111307206282
+  },
+  {
+    "name": "Ste-Catherine / Sanguinet",
+    "lon": -73.5612452030182,
+    "lat": 45.5129361778741
+  },
+  {
+    "name": "Crescent / de Maisonneuve",
+    "lon": -73.577595949173,
+    "lat": 45.4981204124733
+  },
+  {
+    "name": "Duchesneau / de Grosbois",
+    "lon": -73.5312151908875,
+    "lat": 45.6112943782398
+  },
+  {
+    "name": "7e avenue / Masson",
+    "lon": -73.5746964812279,
+    "lat": 45.5486315445235
+  },
+  {
+    "name": "Metcalfe / de Maisonneuve (sud)",
+    "lon": -73.5734578129086,
+    "lat": 45.5013750273301
+  },
+  {
+    "name": "Sanguinet / de Maisonneuve",
+    "lon": -73.5626184940338,
+    "lat": 45.5134407181652
+  },
+  {
+    "name": "St-Denis / Ste-Catherine",
+    "lon": -73.5603104531765,
+    "lat": 45.5137229122146
+  },
+  {
+    "name": "Berri / de Maisonneuve",
+    "lon": -73.561350492082,
+    "lat": 45.5153135057021
+  },
+  {
+    "name": "Jacques-Le Ber / de la Pointe Nord",
+    "lon": -73.5398056358099,
+    "lat": 45.4725990030448
+  },
+  {
+    "name": "Marché St-Jacques (Atateken)",
+    "lon": -73.5639146839003,
+    "lat": 45.5206659924189
+  },
+  {
+    "name": "St-André / Ontario",
+    "lon": -73.56353,
+    "lat": 45.51889
+  },
+  {
+    "name": "Métro Sherbrooke (de Rigaud / Berri)",
+    "lon": -73.5680043697357,
+    "lat": 45.5181431215493
+  },
+  {
+    "name": "de l'Hôtel-de-Ville / Ontario",
+    "lon": -73.5666632652283,
+    "lat": 45.5137452022244
+  },
+  {
+    "name": "St-André / de Maisonneuve",
+    "lon": -73.5597404837608,
+    "lat": 45.5170859607847
+  },
+  {
+    "name": "de la Commune / des Soeurs-Grises",
+    "lon": -73.5527318716049,
+    "lat": 45.4979286472605
+  },
+  {
+    "name": "St-Dominique / St-Viateur",
+    "lon": -73.5981276259554,
+    "lat": 45.526499604634
+  },
+  {
+    "name": "Notre-Dame / St-Gabriel",
+    "lon": -73.5550493001938,
+    "lat": 45.5071176028256
+  },
+  {
+    "name": "de la Commune / Place Jacques-Cartier",
+    "lon": -73.551836013794,
+    "lat": 45.5076100945105
+  },
+  {
+    "name": "de Maisonneuve / Mansfield (sud)",
+    "lon": -73.57346534729,
+    "lat": 45.5020538640575
+  },
+  {
+    "name": "Bourget / St-Jacques",
+    "lon": -73.5835155844688,
+    "lat": 45.4806736859318
+  },
+  {
+    "name": "St-Antoine / St-François-Xavier",
+    "lon": -73.5591839253902,
+    "lat": 45.5045770667804
+  },
+  {
+    "name": "Métro Place-d'Armes (St-Urbain / Viger)",
+    "lon": -73.5596989095211,
+    "lat": 45.5063234039133
+  },
+  {
+    "name": "St-André /  Cherrier",
+    "lon": -73.567701280117,
+    "lat": 45.5205016930878
+  },
+  {
+    "name": "Viger / Chenneville",
+    "lon": -73.5608911514282,
+    "lat": 45.5053116652092
+  },
+  {
+    "name": "de la Commune / St-Sulpice",
+    "lon": -73.553469479084,
+    "lat": 45.504242455634
+  },
+  {
+    "name": "de Mentana / du Mont-Royal",
+    "lon": -73.5800528526306,
+    "lat": 45.5269454454088
+  },
+  {
+    "name": "des Récollets / McGill",
+    "lon": -73.5590447486356,
+    "lat": 45.5008905688119
+  },
+  {
+    "name": "Lambert-Closse / de Maisonneuve",
+    "lon": -73.5849962224529,
+    "lat": 45.4909250922063
+  },
+  {
+    "name": "Métro Square-Victoria-OACI (St-Jacques)",
+    "lon": -73.5608308017254,
+    "lat": 45.5011584879247
+  },
+  {
+    "name": "Gare Centrale (de la Gauchetière / Mansfield)",
+    "lon": -73.5660799094876,
+    "lat": 45.4998253115588
+  },
+  {
+    "name": "Laval / Rachel",
+    "lon": -73.5795271396637,
+    "lat": 45.5202244955838
+  },
+  {
+    "name": "Métro Bonaventure (de la Gauchetière / Mansfield)",
+    "lon": -73.5668584332598,
+    "lat": 45.4988474902584
+  },
+  {
+    "name": "Milton / Durocher",
+    "lon": -73.5749298334122,
+    "lat": 45.5081409594177
+  },
+  {
+    "name": "Garnier / Beaubien",
+    "lon": -73.5983937978745,
+    "lat": 45.5414482343416
+  },
+  {
+    "name": "Queen / Wellington",
+    "lon": -73.5551790707177,
+    "lat": 45.4975683676771
+  },
+  {
+    "name": "Robert-Bourassa / St-Maurice",
+    "lon": -73.5605558753014,
+    "lat": 45.4983704582895
+  },
+  {
+    "name": "Henri-Julien / de Bellechasse",
+    "lon": -73.6031895875931,
+    "lat": 45.5315734419593
+  },
+  {
+    "name": "de la Commune / King",
+    "lon": -73.5526764718907,
+    "lat": 45.4975269572185
+  },
+  {
+    "name": "Métro Place-des-Arts (du Président-Kennedy / Jeanne-Mance)",
+    "lon": -73.5688143968582,
+    "lat": 45.5082046150514
+  },
+  {
+    "name": "Place du Canada (Peel / des Canadiens-de-Montréal)",
+    "lon": -73.5682511329651,
+    "lat": 45.4977955451333
+  },
+  {
+    "name": "Drummond / des-Canadiens-de-Montréal",
+    "lon": -73.5702763560084,
+    "lat": 45.4967606775214
+  },
+  {
+    "name": "Metcalfe / René-Lévesque",
+    "lon": -73.569884656863,
+    "lat": 45.4996075934605
+  },
+  {
+    "name": "Hutchison / Beaubien",
+    "lon": -73.6131362431115,
+    "lat": 45.5260742347505
+  },
+  {
+    "name": "Cathcart / McGill College",
+    "lon": -73.570454878145,
+    "lat": 45.5011876814898
+  },
+  {
+    "name": "Metcalfe / Ste-Catherine",
+    "lon": -73.5723146796227,
+    "lat": 45.5007806174171
+  },
+  {
+    "name": "Stanley / René-Lévesque",
+    "lon": -73.5708126425743,
+    "lat": 45.4979342874231
+  },
+  {
+    "name": "Métro Peel (de Maisonneuve / Stanley)",
+    "lon": -73.57507,
+    "lat": 45.50038
+  },
+  {
+    "name": "de la Montagne / Sherbrooke",
+    "lon": -73.5789075493813,
+    "lat": 45.4997184305162
+  },
+  {
+    "name": "Quai de la navette fluviale",
+    "lon": -73.5384249687195,
+    "lat": 45.513666262071
+  },
+  {
+    "name": "Jean-Rivard / du Cirque",
+    "lon": -73.6165121197701,
+    "lat": 45.5626874379686
+  },
+  {
+    "name": "University / Milton",
+    "lon": -73.5766009082363,
+    "lat": 45.5065330810458
+  },
+  {
+    "name": "de Maisonneuve / Aylmer (ouest)",
+    "lon": -73.5706517100334,
+    "lat": 45.5051734404233
+  },
+  {
+    "name": "Ste-Catherine / St-Clément",
+    "lon": -73.5302495956421,
+    "lat": 45.5567173055894
+  },
+  {
+    "name": "St-Alexandre / Ste-Catherine",
+    "lon": -73.5674786567688,
+    "lat": 45.5052735403446
+  },
+  {
+    "name": "Métro Vendôme  (Northcliffe / de Maisonneuve)",
+    "lon": -73.6052763462067,
+    "lat": 45.4734525430519
+  },
+  {
+    "name": "Mackay / de Maisonneuve",
+    "lon": -73.5786366462708,
+    "lat": 45.4966351550403
+  },
+  {
+    "name": "5e avenue / Rosemont",
+    "lon": -73.5830837488174,
+    "lat": 45.5499004802363
+  },
+  {
+    "name": "Aylmer / Ste-Catherine",
+    "lon": -73.5690190688547,
+    "lat": 45.5043763453308
+  },
+  {
+    "name": "Duke / Nazareth",
+    "lon": -73.5546134412289,
+    "lat": 45.4957223603084
+  },
+  {
+    "name": "Peel / Notre-Dame",
+    "lon": -73.5632944107056,
+    "lat": 45.495446920887
+  },
+  {
+    "name": "Henri-Julien / du Carmel",
+    "lon": -73.5950232669711,
+    "lat": 45.5279509378701
+  },
+  {
+    "name": "Métro Lucien-L'Allier (Lucien l'Allier / Argyle)",
+    "lon": -73.57112377882,
+    "lat": 45.4948715959749
+  },
+  {
+    "name": "du Havre / Hochelaga",
+    "lon": -73.5579090714782,
+    "lat": 45.5358838959457
+  },
+  {
+    "name": "Crescent / René-Lévesque",
+    "lon": -73.5734586417675,
+    "lat": 45.496031875525
+  },
+  {
+    "name": "Métro Beaubien (de St-Vallier / Beaubien)",
+    "lon": -73.6046326160431,
+    "lat": 45.5347844427484
+  },
+  {
+    "name": "Métro Atwater (Atwater / Ste-Catherine )",
+    "lon": -73.5845257787651,
+    "lat": 45.4895145510074
+  },
+  {
+    "name": "Chomedey / de Maisonneuve",
+    "lon": -73.5839447379112,
+    "lat": 45.491750449904
+  },
+  {
+    "name": "Clark / de Liège",
+    "lon": -73.6381127730783,
+    "lat": 45.5399880240158
+  },
+  {
+    "name": "Ste-Catherine / St-Marc",
+    "lon": -73.5802862048149,
+    "lat": 45.4928733362028
+  },
+  {
+    "name": "Ste-Catherine / Bishop",
+    "lon": -73.5762146115303,
+    "lat": 45.4965806321865
+  },
+  {
+    "name": "Ste-Catherine / St-Laurent",
+    "lon": -73.5637637972832,
+    "lat": 45.5100123395076
+  },
+  {
+    "name": "Mackay / Sherbrooke",
+    "lon": -73.5806000232697,
+    "lat": 45.4975864763368
+  },
+  {
+    "name": "St-Patrick / Briand",
+    "lon": -73.5958671569824,
+    "lat": 45.4636606403556
+  },
+  {
+    "name": "de Rouen / Lespérance",
+    "lon": -73.5528177022934,
+    "lat": 45.5388594629623
+  },
+  {
+    "name": "St-Timothée / René-Lévesque",
+    "lon": -73.5554605726793,
+    "lat": 45.5161096747941
+  },
+  {
+    "name": "Plessis / René-Lévesque",
+    "lon": -73.5519097745419,
+    "lat": 45.5193750411687
+  },
+  {
+    "name": "René-Lévesque / Papineau",
+    "lon": -73.5499919950962,
+    "lat": 45.5209705766044
+  },
+  {
+    "name": "Ste-Catherine / St-Mathieu",
+    "lon": -73.5791784524918,
+    "lat": 45.4938469014278
+  },
+  {
+    "name": "de Maisonneuve / Fullum",
+    "lon": -73.5494837164879,
+    "lat": 45.5279714165933
+  },
+  {
+    "name": "Frontenac / Ste-Catherine",
+    "lon": -73.5455918312073,
+    "lat": 45.5300627614404
+  },
+  {
+    "name": "Fullum / Ste-Catherine",
+    "lon": -73.5479422704157,
+    "lat": 45.527087736963
+  },
+  {
+    "name": "Montcalm / de Maisonneuve",
+    "lon": -73.5578896521474,
+    "lat": 45.5191319671162
+  },
+  {
+    "name": "Alexandre-DeSève / Ste-Catherine",
+    "lon": -73.5537980496883,
+    "lat": 45.5211897037242
+  },
+  {
+    "name": "Métro Papineau (Dorion / De Maisonneuve)",
+    "lon": -73.5523660183117,
+    "lat": 45.5238445756922
+  },
+  {
+    "name": "St-Nicolas / Place d'Youville",
+    "lon": -73.5551664885315,
+    "lat": 45.5019869442258
+  },
+  {
+    "name": "Lebrun / Notre-Dame",
+    "lon": -73.5116672515869,
+    "lat": 45.59653748533
+  },
+  {
+    "name": "de Maisonneuve / Aylmer (est)",
+    "lon": -73.5704317688942,
+    "lat": 45.5053859175677
+  },
+  {
+    "name": "Square-Victoria (Viger / du Square-Victoria)",
+    "lon": -73.5629413836068,
+    "lat": 45.502085039351
+  },
+  {
+    "name": "Dorion / Ontario",
+    "lon": -73.5582116246223,
+    "lat": 45.5269912774535
+  },
+  {
+    "name": "Métro Frontenac (Ontario / du Havre)",
+    "lon": -73.5521793365478,
+    "lat": 45.5337059877989
+  },
+  {
+    "name": "Gascon / de Rouen",
+    "lon": -73.5553961996629,
+    "lat": 45.5353519228624
+  },
+  {
+    "name": "de Maisonneuve / de Bleury",
+    "lon": -73.5690772533417,
+    "lat": 45.5071006850957
+  },
+  {
+    "name": "La Fontaine / Alexandre-DeSève",
+    "lon": -73.5579997301102,
+    "lat": 45.5233036603343
+  },
+  {
+    "name": "Ontario / Poupart",
+    "lon": -73.5536502600371,
+    "lat": 45.5318165280849
+  },
+  {
+    "name": "de la Peltrie / de la Côte-des-Neiges",
+    "lon": -73.6301994323731,
+    "lat": 45.4997466304274
+  },
+  {
+    "name": "Métro Villa-Maria (de Monkland / Décarie)",
+    "lon": -73.61956179142,
+    "lat": 45.4790046017838
+  },
+  {
+    "name": "Henri-Julien / de Castelnau",
+    "lon": -73.6182153224945,
+    "lat": 45.5378911087848
+  },
+  {
+    "name": "Parc Benny (Benny / de Monkland)",
+    "lon": -73.6315867306621,
+    "lat": 45.4669131054263
+  },
+  {
+    "name": "Fullum / Sherbrooke",
+    "lon": -73.5622805356979,
+    "lat": 45.5337856631235
+  },
+  {
+    "name": "Messier / Rachel",
+    "lon": -73.5653246445145,
+    "lat": 45.534518136337
+  },
+  {
+    "name": "de Bordeaux / Sherbrooke",
+    "lon": -73.56293704368,
+    "lat": 45.5298179975859
+  },
+  {
+    "name": "Jeanne-Mance / Sherbrooke",
+    "lon": -73.5712230205536,
+    "lat": 45.5093469391878
+  },
+  {
+    "name": "University / Prince Arthur",
+    "lon": -73.5787754652392,
+    "lat": 45.5075118991584
+  },
+  {
+    "name": "Hutchison / Prince-Arthur",
+    "lon": -73.5761073231697,
+    "lat": 45.5097585860763
+  },
+  {
+    "name": "André-Laurendeau / Rachel",
+    "lon": -73.5625648498535,
+    "lat": 45.5430318724388
+  },
+  {
+    "name": "Atwater / Sherbrooke",
+    "lon": -73.5876300930977,
+    "lat": 45.4912258547597
+  },
+  {
+    "name": "Drolet / Beaubien",
+    "lon": -73.605834,
+    "lat": 45.533348
+  },
+  {
+    "name": "de Gaspé / Beaubien",
+    "lon": -73.6070010066032,
+    "lat": 45.5319579168264
+  },
+  {
+    "name": "Parc du Pélican (2e avenue / St-Joseph)",
+    "lon": -73.5717111825943,
+    "lat": 45.5445808311682
+  },
+  {
+    "name": "Métro Fabre (Fabre / Jean-Talon",
+    "lon": -73.6077654361725,
+    "lat": 45.5466348116571
+  },
+  {
+    "name": "Métro D'Iberville (Louis-Hébert / Jean-Talon)",
+    "lon": -73.6023500561714,
+    "lat": 45.552957242708
+  },
+  {
+    "name": "Drummond / Sherbrooke",
+    "lon": -73.578113079202,
+    "lat": 45.5005357522142
+  },
+  {
+    "name": "Drolet / Marie-Anne",
+    "lon": -73.5811766982079,
+    "lat": 45.5224025734141
+  },
+  {
+    "name": "Bercy / Rachel",
+    "lon": -73.5619640350342,
+    "lat": 45.5384034097925
+  },
+  {
+    "name": "Parthenais / Larivière",
+    "lon": -73.5578462109697,
+    "lat": 45.5302595452595
+  },
+  {
+    "name": "Berri / Laurier",
+    "lon": -73.5881750937733,
+    "lat": 45.5280149805622
+  },
+  {
+    "name": "Calixa-Lavallée / Rachel (ouest)",
+    "lon": -73.5719577784721,
+    "lat": 45.527828943945
+  },
+  {
+    "name": "Gauthier / de Lorimier",
+    "lon": -73.5653637349606,
+    "lat": 45.5316636305575
+  },
+  {
+    "name": "Gauthier / Parthenais",
+    "lon": -73.5637798905373,
+    "lat": 45.5329262557465
+  },
+  {
+    "name": "Émile-Duployé / Rachel",
+    "lon": -73.5699812072198,
+    "lat": 45.5297070760969
+  },
+  {
+    "name": "des Érables / Rachel",
+    "lon": -73.5666016330288,
+    "lat": 45.5332682945395
+  },
+  {
+    "name": "de Lanaudière / du Mont-Royal",
+    "lon": -73.5768820847443,
+    "lat": 45.5300880233173
+  },
+  {
+    "name": "Henri-Julien / Duluth",
+    "lon": -73.5767456889153,
+    "lat": 45.519708622695
+  },
+  {
+    "name": "du Parc-La Fontaine / Duluth",
+    "lon": -73.5719767212868,
+    "lat": 45.5245176148878
+  },
+  {
+    "name": "du Parc-La Fontaine / Roy",
+    "lon": -73.5689087864193,
+    "lat": 45.5231827906644
+  },
+  {
+    "name": "Calixa-Lavallée / Sherbrooke",
+    "lon": -73.56545,
+    "lat": 45.52479
+  },
+  {
+    "name": "Émile-Duployé / Sherbrooke",
+    "lon": -73.5645255446434,
+    "lat": 45.5271953631905
+  },
+  {
+    "name": "Chapleau / du Mont-Royal",
+    "lon": -73.56936,
+    "lat": 45.53867
+  },
+  {
+    "name": "Messier / du Mont-Royal",
+    "lon": -73.5710031,
+    "lat": 45.53711414
+  },
+  {
+    "name": "Parthenais / du Mont-Royal",
+    "lon": -73.5714134573937,
+    "lat": 45.5364039651641
+  },
+  {
+    "name": "Marie-Anne / de Bordeaux",
+    "lon": -73.570539951761,
+    "lat": 45.5336008498988
+  },
+  {
+    "name": "Marie-Anne / Papineau",
+    "lon": -73.5724139213562,
+    "lat": 45.5317669714818
+  },
+  {
+    "name": "Marquette / du Mont-Royal",
+    "lon": -73.575431406498,
+    "lat": 45.5322179114747
+  },
+  {
+    "name": "Parc St-Roch (Ball / Durocher)",
+    "lon": -73.6314412951469,
+    "lat": 45.5319886840968
+  },
+  {
+    "name": "Marie-Anne / Christophe-Colomb",
+    "lon": -73.5767725696132,
+    "lat": 45.5270225705424
+  },
+  {
+    "name": "de Brébeuf / du Mont-Royal",
+    "lon": -73.5779392719269,
+    "lat": 45.5292754628482
+  },
+  {
+    "name": "Gilford / de Brébeuf",
+    "lon": -73.581557571888,
+    "lat": 45.5308702477731
+  },
+  {
+    "name": "20e avenue / de Bellechasse",
+    "lon": -73.5767751932144,
+    "lat": 45.5599295114252
+  },
+  {
+    "name": "Garnier / Gilford",
+    "lon": -73.5801609651026,
+    "lat": 45.5325067440398
+  },
+  {
+    "name": "Marquette / du Mont-Royal (sud)",
+    "lon": -73.5751430690288,
+    "lat": 45.5320772279796
+  },
+  {
+    "name": "St-Dominique / de Bellechasse",
+    "lon": -73.604888767004,
+    "lat": 45.5295246656531
+  },
+  {
+    "name": "Marquette / Laurier",
+    "lon": -73.5822,
+    "lat": 45.53543
+  },
+  {
+    "name": "de Lanaudière / Laurier",
+    "lon": -73.5835737642083,
+    "lat": 45.5332563449557
+  },
+  {
+    "name": "Laurier / de Brébeuf",
+    "lon": -73.5846640821728,
+    "lat": 45.5325884011355
+  },
+  {
+    "name": "St-Grégoire / Christophe-Colomb",
+    "lon": -73.5899394750595,
+    "lat": 45.5325561140968
+  },
+  {
+    "name": "Garnier / St-Grégoire",
+    "lon": -73.5871016979218,
+    "lat": 45.5358215436799
+  },
+  {
+    "name": "Marmier / St-Denis",
+    "lon": -73.5983964800835,
+    "lat": 45.5308049540793
+  },
+  {
+    "name": "Boyer / du Mont-Royal",
+    "lon": -73.5799167305231,
+    "lat": 45.5274321263806
+  },
+  {
+    "name": "St-André / Laurier",
+    "lon": -73.586843175226,
+    "lat": 45.5292027121622
+  },
+  {
+    "name": "Paré / Mountain Sights",
+    "lon": -73.6530089378357,
+    "lat": 45.4980828115027
+  },
+  {
+    "name": "Berri / Cherrier",
+    "lon": -73.5692971944809,
+    "lat": 45.5192661569113
+  },
+  {
+    "name": "Roy / St-Denis",
+    "lon": -73.572682966369,
+    "lat": 45.5191010779923
+  },
+  {
+    "name": "du Parc-La Fontaine / Rachel",
+    "lon": -73.5742445290089,
+    "lat": 45.5255116850989
+  },
+  {
+    "name": "St-Hubert / Duluth",
+    "lon": -73.574184179306,
+    "lat": 45.5224256527886
+  },
+  {
+    "name": "St-André / Rachel",
+    "lon": -73.5753715690407,
+    "lat": 45.5240956132359
+  },
+  {
+    "name": "Duluth  / St-Denis",
+    "lon": -73.5759490728378,
+    "lat": 45.5206276060793
+  },
+  {
+    "name": "McGill / Wellington",
+    "lon": -73.5549078283202,
+    "lat": 45.4994519613413
+  },
+  {
+    "name": "Clark / Rachel",
+    "lon": -73.5824152455461,
+    "lat": 45.5175374492075
+  },
+  {
+    "name": "de l'Hôtel-de-Ville / du Mont-Royal",
+    "lon": -73.5846085846424,
+    "lat": 45.5221780041457
+  },
+  {
+    "name": "Laval / du Mont-Royal",
+    "lon": -73.5841459035873,
+    "lat": 45.5223645775784
+  },
+  {
+    "name": "Resther / du Mont-Royal",
+    "lon": -73.5817158222199,
+    "lat": 45.5256037625471
+  },
+  {
+    "name": "des Érables / Bélanger",
+    "lon": -73.6008735001087,
+    "lat": 45.5491208553507
+  },
+  {
+    "name": "St-Hubert / Laurier",
+    "lon": -73.5881147440705,
+    "lat": 45.5289986543804
+  },
+  {
+    "name": "McGill / Place d'Youville",
+    "lon": -73.5562525814112,
+    "lat": 45.5000145811025
+  },
+  {
+    "name": "de Mentana / Marie-Anne",
+    "lon": -73.5778588056564,
+    "lat": 45.5260265652214
+  },
+  {
+    "name": "Chabot / Villeray",
+    "lon": -73.6130064725876,
+    "lat": 45.5522893764292
+  },
+  {
+    "name": "Berri / Gilford",
+    "lon": -73.586061000824,
+    "lat": 45.5267763274829
+  },
+  {
+    "name": "St-Zotique / St-Urbain",
+    "lon": -73.6140078310564,
+    "lat": 45.5309027380504
+  },
+  {
+    "name": "Waverly / Bernard",
+    "lon": -73.6041337251663,
+    "lat": 45.525624432974
+  },
+  {
+    "name": "de l'Esplanade / Fairmount",
+    "lon": -73.5969775915146,
+    "lat": 45.5215465744536
+  },
+  {
+    "name": "Maguire / de Gaspé",
+    "lon": -73.5943043233056,
+    "lat": 45.526110205402
+  },
+  {
+    "name": "de Bullion / Laurier",
+    "lon": -73.5913065727982,
+    "lat": 45.5244860148859
+  },
+  {
+    "name": "Villeneuve / St-Dominique",
+    "lon": -73.5887013189858,
+    "lat": 45.5222726645267
+  },
+  {
+    "name": "de Bordeaux / Masson",
+    "lon": -73.5825204849243,
+    "lat": 45.539037937964
+  },
+  {
+    "name": "Hélène-Baillargeon / St-Denis",
+    "lon": -73.5951295495033,
+    "lat": 45.5297358177783
+  },
+  {
+    "name": "Clark / St-Viateur",
+    "lon": -73.5993563756347,
+    "lat": 45.5251943015533
+  },
+  {
+    "name": "Maguire / St-Laurent",
+    "lon": -73.5958108305931,
+    "lat": 45.5246284855926
+  },
+  {
+    "name": "de l'Hôtel-de-Ville / Villeneuve",
+    "lon": -73.5873275623817,
+    "lat": 45.5234808276069
+  },
+  {
+    "name": "Milton / Hutchison",
+    "lon": -73.5743325953081,
+    "lat": 45.5087192032529
+  },
+  {
+    "name": "Jeanne-Mance / Milton",
+    "lon": -73.5732078552246,
+    "lat": 45.5102529342971
+  },
+  {
+    "name": "Prince-Arthur / du Parc",
+    "lon": -73.5755789279938,
+    "lat": 45.5105010465965
+  },
+  {
+    "name": "Ste-Famille / des Pins",
+    "lon": -73.5769280791283,
+    "lat": 45.5128561793357
+  },
+  {
+    "name": "Boyer / Jean-Talon",
+    "lon": -73.6121320724487,
+    "lat": 45.5413749688661
+  },
+  {
+    "name": "Milton / St-Laurent",
+    "lon": -73.5705564916134,
+    "lat": 45.5129163250903
+  },
+  {
+    "name": "Métro Sauvé (Berri / Sauvé)",
+    "lon": -73.6563670635223,
+    "lat": 45.5506920684198
+  },
+  {
+    "name": "des Pins / St-Laurent",
+    "lon": -73.5750961303711,
+    "lat": 45.515228128815
+  },
+  {
+    "name": "Duluth / de l'Esplanade",
+    "lon": -73.5810559988022,
+    "lat": 45.5151322754258
+  },
+  {
+    "name": "Coloniale / Marie-Anne",
+    "lon": -73.5830765966966,
+    "lat": 45.5199736855172
+  },
+  {
+    "name": "du Square Saint-Louis / Laval",
+    "lon": -73.570156325477,
+    "lat": 45.5160865242307
+  },
+  {
+    "name": "Mackay / Ste-Catherine",
+    "lon": -73.5775380135237,
+    "lat": 45.4961169507838
+  },
+  {
+    "name": "Parc Jeanne-Mance (monument sir George-Étienne-Cartier)",
+    "lon": -73.5848640650511,
+    "lat": 45.5148749035694
+  },
+  {
+    "name": "Vallières / St-Laurent",
+    "lon": -73.5836161673069,
+    "lat": 45.5189672233201
+  },
+  {
+    "name": "de Bullion / Roy",
+    "lon": -73.5747407669805,
+    "lat": 45.5167627419036
+  },
+  {
+    "name": "Rachel / de Brébeuf",
+    "lon": -73.5727014299664,
+    "lat": 45.526911494644
+  },
+  {
+    "name": "du Mont-Royal / Clark",
+    "lon": -73.58685,
+    "lat": 45.51941
+  },
+  {
+    "name": "Viger / St-Alexandre",
+    "lon": -73.5625783195064,
+    "lat": 45.5027771812915
+  },
+  {
+    "name": "de l'Esplanade / Marie-Anne",
+    "lon": -73.5857659578323,
+    "lat": 45.5173612943455
+  },
+  {
+    "name": "Villeneuve / du Parc",
+    "lon": -73.5923923552036,
+    "lat": 45.5181976235214
+  },
+  {
+    "name": "de l'Esplanade / Villeneuve",
+    "lon": -73.5909595385965,
+    "lat": 45.5194318421386
+  },
+  {
+    "name": "Hôpital Maisonneuve-Rosemont (Rosemont / Chatelain)",
+    "lon": -73.5609831706461,
+    "lat": 45.5755658969059
+  },
+  {
+    "name": "Jeanne-Mance / Laurier",
+    "lon": -73.5949762166638,
+    "lat": 45.5202763332061
+  },
+  {
+    "name": "Parc Plage",
+    "lon": -73.527491,
+    "lat": 45.502634
+  },
+  {
+    "name": "Waverly / St-Viateur",
+    "lon": -73.6001844285147,
+    "lat": 45.5239277264816
+  },
+  {
+    "name": "Jeanne-Mance / St-Viateur",
+    "lon": -73.6018865462575,
+    "lat": 45.5229892381437
+  },
+  {
+    "name": "Clark / de l'Arcade",
+    "lon": -73.6039835214615,
+    "lat": 45.527371996141
+  },
+  {
+    "name": "Laurier / Chabot",
+    "lon": -73.5793305095467,
+    "lat": 45.5370722094242
+  },
+  {
+    "name": "Chambord / Gilford",
+    "lon": -73.5810687766207,
+    "lat": 45.531495896911
+  },
+  {
+    "name": "St-Dominique / Napoléon",
+    "lon": -73.5772204399109,
+    "lat": 45.5166644221988
+  },
+  {
+    "name": "de Bordeaux / Jean-Talon",
+    "lon": -73.6055660247803,
+    "lat": 45.5497547929864
+  },
+  {
+    "name": "Clanranald / de la Côte-St-Luc",
+    "lon": -73.6269271373749,
+    "lat": 45.4790083631558
+  },
+  {
+    "name": "Dorion / Gauthier",
+    "lon": -73.5664305339924,
+    "lat": 45.5308116522186
+  },
+  {
+    "name": "Bloomfield / Bernard",
+    "lon": -73.607709168391,
+    "lat": 45.5203025695855
+  },
+  {
+    "name": "Bloomfield / Van Horne",
+    "lon": -73.6132076382637,
+    "lat": 45.5226910355524
+  },
+  {
+    "name": "Métro Outremont (Stuart / Van Horne)",
+    "lon": -73.6158562204582,
+    "lat": 45.5197953153024
+  },
+  {
+    "name": "St-Dominique / St-Zotique",
+    "lon": -73.6110632121563,
+    "lat": 45.532264610185
+  },
+  {
+    "name": "St-Dominique / Rachel",
+    "lon": -73.5815605645712,
+    "lat": 45.5186116049139
+  },
+  {
+    "name": "Mozart / Drolet",
+    "lon": -73.6128616333008,
+    "lat": 45.5363250568001
+  },
+  {
+    "name": "Marché Jean-Talon (Henri-Julien / Jean-Talon)",
+    "lon": -73.6148879583925,
+    "lat": 45.5367852512844
+  },
+  {
+    "name": "de Gaspé / Dante",
+    "lon": -73.612172305584,
+    "lat": 45.5342978253927
+  },
+  {
+    "name": "Mozart / St-Laurent",
+    "lon": -73.6154638230937,
+    "lat": 45.5332862470923
+  },
+  {
+    "name": "Métro Jean-Talon (St-Vallier / Jean-Talon)",
+    "lon": -73.6132934689522,
+    "lat": 45.5387786793542
+  },
+  {
+    "name": "Boyer / Bélanger",
+    "lon": -73.60897,
+    "lat": 45.54006
+  },
+  {
+    "name": "Boyer / St-Zotique",
+    "lon": -73.6058074235916,
+    "lat": 45.5386622004592
+  },
+  {
+    "name": "de St-Vallier / St-Zotique",
+    "lon": -73.6080819368362,
+    "lat": 45.5364201255129
+  },
+  {
+    "name": "de Lanaudière / Rosemont",
+    "lon": -73.5923460127742,
+    "lat": 45.5378438146029
+  },
+  {
+    "name": "Durocher / Sherbrooke",
+    "lon": -73.5722798109055,
+    "lat": 45.5070882905057
+  },
+  {
+    "name": "Cartier / Dandurand",
+    "lon": -73.5859456658363,
+    "lat": 45.5392355905587
+  },
+  {
+    "name": "Louis-Hémon / Rosemont",
+    "lon": -73.5879170894623,
+    "lat": 45.5443055134182
+  },
+  {
+    "name": "Christophe-Colomb / Beaubien",
+    "lon": -73.6011564731598,
+    "lat": 45.537839326553
+  },
+  {
+    "name": "Hingston / de Monkland",
+    "lon": -73.6275869607925,
+    "lat": 45.4704994976581
+  },
+  {
+    "name": "de Bordeaux / de Bellechasse",
+    "lon": -73.5915461182594,
+    "lat": 45.5432591762628
+  },
+  {
+    "name": "Le Ber / Ste-Madeleine",
+    "lon": -73.5531637072563,
+    "lat": 45.4804169793056
+  },
+  {
+    "name": "des Écores / de Bellechasse",
+    "lon": -73.5895586013794,
+    "lat": 45.5460562530393
+  },
+  {
+    "name": "Chabot / Beaubien",
+    "lon": -73.5958242416382,
+    "lat": 45.5444557936365
+  },
+  {
+    "name": "de Normanville / Beaubien",
+    "lon": -73.6006007343985,
+    "lat": 45.5393931902455
+  },
+  {
+    "name": "Wurtele / de Rouen",
+    "lon": -73.5537323941753,
+    "lat": 45.5377135347612
+  },
+  {
+    "name": "Fabre / St-Zotique",
+    "lon": -73.6012613587627,
+    "lat": 45.5436539162079
+  },
+  {
+    "name": "Prince-Albert / St-Jean-Baptiste",
+    "lon": -73.4923571348736,
+    "lat": 45.640138058064
+  },
+  {
+    "name": "6e Avenue / Bélanger",
+    "lon": -73.5963191092014,
+    "lat": 45.5545828152497
+  },
+  {
+    "name": "Cartier / Bélanger",
+    "lon": -73.60281676054,
+    "lat": 45.5467790394762
+  },
+  {
+    "name": "Christophe-Colomb / St-Joseph",
+    "lon": -73.5843926668167,
+    "lat": 45.5303648655596
+  },
+  {
+    "name": "Parc de Turin (de Lanaudière / Jean-Talon)",
+    "lon": -73.6103296279907,
+    "lat": 45.5453503341932
+  },
+  {
+    "name": "de la Roche / Bélanger",
+    "lon": -73.6075795348916,
+    "lat": 45.5415913568121
+  },
+  {
+    "name": "Louis-Hébert / St-Zotique",
+    "lon": -73.59576,
+    "lat": 45.55001
+  },
+  {
+    "name": "Louis-Hébert / Bélanger",
+    "lon": -73.5991649329662,
+    "lat": 45.5515851890843
+  },
+  {
+    "name": "St-Henri / St-Maurice",
+    "lon": -73.5589143633843,
+    "lat": 45.4998086701823
+  },
+  {
+    "name": "Holt / Fullum",
+    "lon": -73.584446310997,
+    "lat": 45.5439373251856
+  },
+  {
+    "name": "de St-Vallier / Rosemont",
+    "lon": -73.5980477929115,
+    "lat": 45.5319210430527
+  },
+  {
+    "name": "Boyer / Rosemont",
+    "lon": -73.5955345630646,
+    "lat": 45.5340986680406
+  },
+  {
+    "name": "de Bellechasse / de St-Vallier",
+    "lon": -73.6011242866516,
+    "lat": 45.533410433633
+  },
+  {
+    "name": "Augustin-Cantin / Shearer",
+    "lon": -73.5636323690414,
+    "lat": 45.4839016954336
+  },
+  {
+    "name": "Marie-Anne / St-Hubert",
+    "lon": -73.5788968205452,
+    "lat": 45.5246829812827
+  },
+  {
+    "name": "Mackenzie / Westbury",
+    "lon": -73.6471476779116,
+    "lat": 45.4942450043274
+  },
+  {
+    "name": "St-Mathieu / Lincoln",
+    "lon": -73.5812672600878,
+    "lat": 45.4949857893094
+  },
+  {
+    "name": "de l'Esplanade / Bernard",
+    "lon": -73.6046599503789,
+    "lat": 45.5251352634746
+  },
+  {
+    "name": "Hutchison / Van Horne",
+    "lon": -73.610546058062,
+    "lat": 45.5249623818038
+  },
+  {
+    "name": "Bernard / Jeanne-Mance",
+    "lon": -73.6049115657806,
+    "lat": 45.5242958728226
+  },
+  {
+    "name": "Parc Henri-Julien (Legendre / Henri-Julien)",
+    "lon": -73.6465036869595,
+    "lat": 45.5461283383866
+  },
+  {
+    "name": "Bibliothèque et Complexe aquatique Rosemont (8e avenue / Rosemont)",
+    "lon": -73.5822522640228,
+    "lat": 45.5515748586425
+  },
+  {
+    "name": "Boyer / de Bellechasse",
+    "lon": -73.599346652627,
+    "lat": 45.5357887602752
+  },
+  {
+    "name": "du Séminaire / de la Montagne",
+    "lon": -73.562462925911,
+    "lat": 45.4921078892434
+  },
+  {
+    "name": "de la Montagne / Notre-Dame",
+    "lon": -73.5646878182888,
+    "lat": 45.4929133790646
+  },
+  {
+    "name": "Fullum / Gilford",
+    "lon": -73.5737818479538,
+    "lat": 45.5391980072494
+  },
+  {
+    "name": "Louis-Hébert / Beaubien",
+    "lon": -73.5920590907335,
+    "lat": 45.5482164252805
+  },
+  {
+    "name": "St-Dominique / Laurier",
+    "lon": -73.5925926920208,
+    "lat": 45.5236873630736
+  },
+  {
+    "name": "Métro Charlevoix (Centre / Charlevoix)",
+    "lon": -73.5695627331734,
+    "lat": 45.4784008983275
+  },
+  {
+    "name": "Notre-Dame / St-Martin",
+    "lon": -73.5687178373337,
+    "lat": 45.4883019464355
+  },
+  {
+    "name": "Hurteau / Springland",
+    "lon": -73.5993486642838,
+    "lat": 45.45297215863
+  },
+  {
+    "name": "6e avenue / Wellington",
+    "lon": -73.5678970813751,
+    "lat": 45.455427151962
+  },
+  {
+    "name": "St-Jacques / Vinet",
+    "lon": -73.5769227147102,
+    "lat": 45.4853289939984
+  },
+  {
+    "name": "St-Antoine / de la Montagne",
+    "lon": -73.5683861375946,
+    "lat": 45.4955240260524
+  },
+  {
+    "name": "Marché Atwater",
+    "lon": -73.577598631382,
+    "lat": 45.4802082280002
+  },
+  {
+    "name": "Workman / Vinet",
+    "lon": -73.5750612616539,
+    "lat": 45.4837888639652
+  },
+  {
+    "name": "Métro Georges-Vanier (Terrasse Coursol / Canning)",
+    "lon": -73.5753120729169,
+    "lat": 45.488826290214
+  },
+  {
+    "name": "de l'Hôtel-de-Ville / Rachel",
+    "lon": -73.5801064968109,
+    "lat": 45.5198965550783
+  },
+  {
+    "name": "4e avenue / de Verdun",
+    "lon": -73.5721234139237,
+    "lat": 45.4568616293835
+  },
+  {
+    "name": "de Darlington / Van Horne",
+    "lon": -73.6257543788088,
+    "lat": 45.5080212581285
+  },
+  {
+    "name": "Bel-Air / St-Antoine",
+    "lon": -73.5836797581214,
+    "lat": 45.4824297233159
+  },
+  {
+    "name": "Goyer / Côte-des-Neiges",
+    "lon": -73.6364937480721,
+    "lat": 45.5032267370252
+  },
+  {
+    "name": "Drolet / St-Zotique",
+    "lon": -73.6094123125076,
+    "lat": 45.5348821414782
+  },
+  {
+    "name": "de Lanaudière / Marie-Anne",
+    "lon": -73.5748064517975,
+    "lat": 45.5293264309009
+  },
+  {
+    "name": "Métro Côte-des-Neiges (Jean-Brillant / de la Côte-des-Neiges)",
+    "lon": -73.622388392796,
+    "lat": 45.4954601014399
+  },
+  {
+    "name": "McLynn / Plamondon",
+    "lon": -73.6470128595829,
+    "lat": 45.4891130876635
+  },
+  {
+    "name": "10e Avenue / Masson",
+    "lon": -73.5737616321785,
+    "lat": 45.5503936627274
+  },
+  {
+    "name": "de Bordeaux / St-Joseph",
+    "lon": -73.5777742168648,
+    "lat": 45.5368325316789
+  },
+  {
+    "name": "La Fontaine / Lyall",
+    "lon": -73.5196280479431,
+    "lat": 45.5794376050546
+  },
+  {
+    "name": "Métro Joliette  (Hochelaga / Joliette)",
+    "lon": -73.5511533915996,
+    "lat": 45.5469919465328
+  },
+  {
+    "name": "Bourbonnière / Hochelaga",
+    "lon": -73.5492289066315,
+    "lat": 45.5498768838581
+  },
+  {
+    "name": "des Pins / Hutchison",
+    "lon": -73.5782500728965,
+    "lat": 45.5107769410202
+  },
+  {
+    "name": "Aylwin / Ontario",
+    "lon": -73.5452324151993,
+    "lat": 45.5442904853743
+  },
+  {
+    "name": "Dézéry / Ontario",
+    "lon": -73.5470294952393,
+    "lat": 45.5409579174176
+  },
+  {
+    "name": "Parc Lalancette (de Rouen / Valois)",
+    "lon": -73.5471260547638,
+    "lat": 45.5481450470022
+  },
+  {
+    "name": "La Fontaine / Bossuet",
+    "lon": -73.5261806845665,
+    "lat": 45.5692653047045
+  },
+  {
+    "name": "Marché Maisonneuve (Ontario / Morgan)",
+    "lon": -73.5396164059966,
+    "lat": 45.5532073970608
+  },
+  {
+    "name": "Desjardins / Ontario",
+    "lon": -73.5408711433411,
+    "lat": 45.5511841787224
+  },
+  {
+    "name": "Guizot / St-Laurent",
+    "lon": -73.634512424469,
+    "lat": 45.5396962357613
+  },
+  {
+    "name": "Faillon / St-Denis",
+    "lon": -73.6202698945999,
+    "lat": 45.5398908527814
+  },
+  {
+    "name": "Drolet / Gounod",
+    "lon": -73.6263746023178,
+    "lat": 45.5409513422573
+  },
+  {
+    "name": "de Gaspé / Jarry",
+    "lon": -73.6304005980492,
+    "lat": 45.540780049798
+  },
+  {
+    "name": "Guizot / St-Denis",
+    "lon": -73.6324618756771,
+    "lat": 45.5434235482902
+  },
+  {
+    "name": "de Gaspé / de Liège",
+    "lon": -73.6363416910172,
+    "lat": 45.542485212372
+  },
+  {
+    "name": "Leman / de Chateaubriand",
+    "lon": -73.6310523748398,
+    "lat": 45.5472110750104
+  },
+  {
+    "name": "Métro Jarry (Lajeunesse / Jarry)",
+    "lon": -73.6277720332146,
+    "lat": 45.5435597418917
+  },
+  {
+    "name": "du Rosaire / St-Hubert",
+    "lon": -73.6216096580029,
+    "lat": 45.5447882871918
+  },
+  {
+    "name": "Boyer / Everett",
+    "lon": -73.61607524188,
+    "lat": 45.5431024305305
+  },
+  {
+    "name": "Parc Villeray (Jarry / Christophe-Colomb)",
+    "lon": -73.6236548423767,
+    "lat": 45.5485132076761
+  },
+  {
+    "name": "Harvard / de Monkland",
+    "lon": -73.6240357160568,
+    "lat": 45.4745651850299
+  },
+  {
+    "name": "de Normanville / Everett",
+    "lon": -73.6143851280212,
+    "lat": 45.5454326052631
+  },
+  {
+    "name": "Regina / de Verdun",
+    "lon": -73.5707885026932,
+    "lat": 45.4673439059613
+  },
+  {
+    "name": "Métro Fabre (Papineau / Jean-Talon)",
+    "lon": -73.6069071292877,
+    "lat": 45.5477618568009
+  },
+  {
+    "name": "Métro Mont-Royal (Utilités publiques / Rivard)",
+    "lon": -73.5814321290127,
+    "lat": 45.5243533093994
+  },
+  {
+    "name": "de Chambly / Sherbrooke",
+    "lon": -73.555269241333,
+    "lat": 45.548950864932
+  },
+  {
+    "name": "Métro St-Michel (10e avenue / Shaughnessy)",
+    "lon": -73.5992842912674,
+    "lat": 45.5585014631966
+  },
+  {
+    "name": "Ryde / Charlevoix",
+    "lon": -73.5646007,
+    "lat": 45.4757434
+  },
+  {
+    "name": "de Laprairie / Centre",
+    "lon": -73.5657781362534,
+    "lat": 45.4805924803838
+  },
+  {
+    "name": "Tupper / du Fort",
+    "lon": -73.5803887249858,
+    "lat": 45.4914315359089
+  },
+  {
+    "name": "Lajeunesse / de Liège",
+    "lon": -73.6351004491917,
+    "lat": 45.5456637606623
+  },
+  {
+    "name": "de Gaspé / Villeray",
+    "lon": -73.6239069700241,
+    "lat": 45.5388872323008
+  },
+  {
+    "name": "Marcil / Sherbrooke",
+    "lon": -73.613924,
+    "lat": 45.471743
+  },
+  {
+    "name": "Ontario / Sicard",
+    "lon": -73.537440598011,
+    "lat": 45.5562618668085
+  },
+  {
+    "name": "de Monkland / Girouard",
+    "lon": -73.6214268211916,
+    "lat": 45.477044971244
+  },
+  {
+    "name": "1ere avenue / St-Zotique",
+    "lon": -73.5935905577571,
+    "lat": 45.5518798667395
+  },
+  {
+    "name": "St-Laurent / Pl. du Marché",
+    "lon": -73.5624159872532,
+    "lat": 45.5092896091311
+  },
+  {
+    "name": "Beaubien / 8e avenue",
+    "lon": -73.5876314342022,
+    "lat": 45.5533199720256
+  },
+  {
+    "name": "15e avenue / Dandurand",
+    "lon": -73.5742592811585,
+    "lat": 45.5547865954348
+  },
+  {
+    "name": "1ère avenue / Rosemont",
+    "lon": -73.5848674178124,
+    "lat": 45.54779995288
+  },
+  {
+    "name": "de la Côte-St-Antoine / Royal",
+    "lon": -73.6198702454567,
+    "lat": 45.4689269848774
+  },
+  {
+    "name": "de Chambly / Rachel",
+    "lon": -73.5582625865936,
+    "lat": 45.549910693591
+  },
+  {
+    "name": "Wilderton  / Van Horne",
+    "lon": -73.6247518658638,
+    "lat": 45.5101416240914
+  },
+  {
+    "name": "Dandurand / D'Iberville",
+    "lon": -73.5809513926506,
+    "lat": 45.5443716426341
+  },
+  {
+    "name": "9e avenue / Masson",
+    "lon": -73.573272228241,
+    "lat": 45.5494899487993
+  },
+  {
+    "name": "U. Concordia - Campus Loyola (Sherbrooke / West Broadway)",
+    "lon": -73.6394852399826,
+    "lat": 45.4575090808307
+  },
+  {
+    "name": "d'Orléans / Masson",
+    "lon": -73.569847,
+    "lat": 45.557192
+  },
+  {
+    "name": "5e avenue / Masson",
+    "lon": -73.5753616690636,
+    "lat": 45.5475358919308
+  },
+  {
+    "name": "Parc du Pélican (1ère avenue / Masson)",
+    "lon": -73.5764425992966,
+    "lat": 45.5451884039477
+  },
+  {
+    "name": "7e avenue / St-Joseph",
+    "lon": -73.5693669319153,
+    "lat": 45.5471081733699
+  },
+  {
+    "name": "15e avenue / Laurier",
+    "lon": -73.5693280398846,
+    "lat": 45.5533199280052
+  },
+  {
+    "name": "St-Rémi / Ste-Émilie",
+    "lon": -73.5892340540886,
+    "lat": 45.4697649741221
+  },
+  {
+    "name": "16e avenue / St-Joseph",
+    "lon": -73.5657714307308,
+    "lat": 45.5529361127727
+  },
+  {
+    "name": "Ottawa / du Séminaire",
+    "lon": -73.5615992546082,
+    "lat": 45.4912954250061
+  },
+  {
+    "name": "Lanouette / de l'Église",
+    "lon": -73.5768342018127,
+    "lat": 45.4633739332744
+  },
+  {
+    "name": "Parc J.-Arthur-Champagne (de Chambly / du Mont-Royal)",
+    "lon": -73.561916,
+    "lat": 45.551584
+  },
+  {
+    "name": "Omer-Lavallée / du Midway",
+    "lon": -73.5621745884419,
+    "lat": 45.5457759528664
+  },
+  {
+    "name": "Darling / Sherbrooke",
+    "lon": -73.5567390918732,
+    "lat": 45.5454551468695
+  },
+  {
+    "name": "Métro Pie-IX (Pierre-de-Coubertin / Desjardins)",
+    "lon": -73.5513746738434,
+    "lat": 45.5543733998197
+  },
+  {
+    "name": "Elmwood / Mc Dougall",
+    "lon": -73.6036401987076,
+    "lat": 45.5177864201081
+  },
+  {
+    "name": "Parc Hilda-Ramacière (de Bullion / Prince-Arthur)",
+    "lon": -73.5721296072006,
+    "lat": 45.5156213198234
+  },
+  {
+    "name": "Parc Pratt (Dunlop / Van Horne)",
+    "lon": -73.6196851730347,
+    "lat": 45.5149189540619
+  },
+  {
+    "name": "Parc Joyce (Rockland / Lajoie)",
+    "lon": -73.614991,
+    "lat": 45.515617
+  },
+  {
+    "name": "de la Côte-Ste-Catherine / Davaar",
+    "lon": -73.6110591888428,
+    "lat": 45.5141624554819
+  },
+  {
+    "name": "Hudson / Goyer",
+    "lon": -73.6326575777275,
+    "lat": 45.5074373678559
+  },
+  {
+    "name": "Parc Jarry (Gary-Carter)",
+    "lon": -73.6237654091747,
+    "lat": 45.5338946040828
+  },
+  {
+    "name": "St-Dominique / Jean-Talon",
+    "lon": -73.6175217570053,
+    "lat": 45.5352039824168
+  },
+  {
+    "name": "des Érables / Laurier",
+    "lon": -73.5776992142201,
+    "lat": 45.5385149136077
+  },
+  {
+    "name": "de Monaco / du Souvenir",
+    "lon": -73.7059235572815,
+    "lat": 45.5695018907559
+  },
+  {
+    "name": "de l'Hôtel-de-Ville / Sherbrooke",
+    "lon": -73.5683557391167,
+    "lat": 45.5145247302944
+  },
+  {
+    "name": "Campus MIL (Outremont / Thérèse-Lavoie Roux)",
+    "lon": -73.6179457604885,
+    "lat": 45.5228751995317
+  },
+  {
+    "name": "Prince-Arthur / St-Urbain",
+    "lon": -73.5738068820137,
+    "lat": 45.5125225767742
+  },
+  {
+    "name": "Parc Jean-Drapeau (Chemin MacDonald)",
+    "lon": -73.5323143,
+    "lat": 45.5123995
+  },
+  {
+    "name": "Casino de Montréal",
+    "lon": -73.52457672,
+    "lat": 45.5063732
+  },
+  {
+    "name": "Métro Parc  (Hutchison / Ogilvy)",
+    "lon": -73.6243924498558,
+    "lat": 45.530351301736
+  },
+  {
+    "name": "La Ronde",
+    "lon": -73.5353323817253,
+    "lat": 45.5215653671063
+  },
+  {
+    "name": "Wilson / Sherbrooke",
+    "lon": -73.6166381835937,
+    "lat": 45.4703791154553
+  },
+  {
+    "name": "Letourneux / Hochelaga",
+    "lon": -73.5466030240059,
+    "lat": 45.5546588807509
+  },
+  {
+    "name": "Cartier / Rosemont",
+    "lon": -73.5908138751984,
+    "lat": 45.5410217903626
+  },
+  {
+    "name": "Notre-Dame-de-Grâce / Décarie",
+    "lon": -73.6152997612953,
+    "lat": 45.4773326470797
+  },
+  {
+    "name": "Métro Côte-Ste-Catherine (Beaucourt / de la Côte-Ste-Catherine)",
+    "lon": -73.633649,
+    "lat": 45.491513
+  },
+  {
+    "name": "de Maisonneuve / Mansfield (sud-est)",
+    "lon": -73.5733064264059,
+    "lat": 45.5022934941626
+  },
+  {
+    "name": "Métro Snowdon (Circle / Queen-Mary)",
+    "lon": -73.6275440454483,
+    "lat": 45.485148850087
+  },
+  {
+    "name": "Chambord / Fleury",
+    "lon": -73.6578798294067,
+    "lat": 45.5596921221234
+  },
+  {
+    "name": "Métro Crémazie (Crémazie / Lajeunesse)",
+    "lon": -73.6384284496307,
+    "lat": 45.5464075214817
+  },
+  {
+    "name": "Ste-Catherine / Union",
+    "lon": -73.5694152116776,
+    "lat": 45.5037038778984
+  },
+  {
+    "name": "Parc St-Henri (Laporte / Guay)",
+    "lon": -73.5856077075005,
+    "lat": 45.4801160762769
+  },
+  {
+    "name": "Métro de l'Église (Ross / de l'Église)",
+    "lon": -73.5659377276897,
+    "lat": 45.4628312022419
+  },
+  {
+    "name": "St-Dominique / Duluth",
+    "lon": -73.5788244009018,
+    "lat": 45.5174214352853
+  },
+  {
+    "name": "Métro Lasalle (de Rushbrooke / Caisse)",
+    "lon": -73.5654690489901,
+    "lat": 45.4707265982564
+  },
+  {
+    "name": "Place du Commerce",
+    "lon": -73.54259,
+    "lat": 45.46714
+  },
+  {
+    "name": "Clark / Prince-Arthur",
+    "lon": -73.57301607728,
+    "lat": 45.5133425123071
+  },
+  {
+    "name": "Berlioz / de l'Île des Soeurs",
+    "lon": -73.5439556837082,
+    "lat": 45.4599857764093
+  },
+  {
+    "name": "St-Urbain / Laurier",
+    "lon": -73.5937428474426,
+    "lat": 45.521710833771
+  },
+  {
+    "name": "de Maisonneuve / Greene",
+    "lon": -73.58929306,
+    "lat": 45.48697062
+  },
+  {
+    "name": "Hillside / Ste-Catherine",
+    "lon": -73.5909104347229,
+    "lat": 45.482846359778
+  },
+  {
+    "name": "Victoria / de Maisonneuve",
+    "lon": -73.6001694202423,
+    "lat": 45.4774285648327
+  },
+  {
+    "name": "Victoria Hall (Sherbrooke)",
+    "lon": -73.6003303527832,
+    "lat": 45.4812914696113
+  },
+  {
+    "name": "de la Côte St-Antoine / Argyle",
+    "lon": -73.5957276821137,
+    "lat": 45.4862410169642
+  },
+  {
+    "name": "Curé-Poirier / Joliette",
+    "lon": -73.4879199974603,
+    "lat": 45.5203416978498
+  },
+  {
+    "name": "St-Charles / Grant",
+    "lon": -73.5090386867523,
+    "lat": 45.5396661772052
+  },
+  {
+    "name": "André-Charpentier / René-Philippe",
+    "lon": -73.4955096244812,
+    "lat": 45.4969773317447
+  },
+  {
+    "name": "St-Sylvestre / St-Charles",
+    "lon": -73.5125068416164,
+    "lat": 45.5364059266111
+  },
+  {
+    "name": "Labonté / du Coteau-Rouge",
+    "lon": -73.4915366397036,
+    "lat": 45.526787093145
+  },
+  {
+    "name": "Tiffin / Logan",
+    "lon": -73.5091227294106,
+    "lat": 45.513798788282
+  },
+  {
+    "name": "Parc Ludger-Duvernay (St-André / St-Hubert)",
+    "lon": -73.5924205183983,
+    "lat": 45.5314746414748
+  },
+  {
+    "name": "14e avenue / Jean-Talon",
+    "lon": -73.5962936282158,
+    "lat": 45.5613240726257
+  },
+  {
+    "name": "Letourneux / Ste-Catherine",
+    "lon": -73.5340999603795,
+    "lat": 45.550783578897
+  },
+  {
+    "name": "Stanley / Sherbrooke",
+    "lon": -73.5772263408035,
+    "lat": 45.5010573232146
+  },
+  {
+    "name": "Boileau / Lacordaire",
+    "lon": -73.5410063714335,
+    "lat": 45.5726825718025
+  },
+  {
+    "name": "Sherbrooke / Jeanne-d'Arc",
+    "lon": -73.554963881561,
+    "lat": 45.5539815605889
+  },
+  {
+    "name": "19e avenue / St-Zotique",
+    "lon": -73.5856479406357,
+    "lat": 45.5616827573486
+  },
+  {
+    "name": "3e avenue / Bannantyne",
+    "lon": -73.5763577930993,
+    "lat": 45.457623467434
+  },
+  {
+    "name": "Beatty / de Verdun",
+    "lon": -73.5725748538971,
+    "lat": 45.4507299769729
+  },
+  {
+    "name": "Métro Jolicoeur (de Sève / Drake)",
+    "lon": -73.5819371044636,
+    "lat": 45.4560854578311
+  },
+  {
+    "name": "Métro Verdun (Willibrord / de Verdun)",
+    "lon": -73.5720035433769,
+    "lat": 45.4593735942534
+  },
+  {
+    "name": "Parc St-Paul (Brisset / Le Caron)",
+    "lon": -73.585529923439,
+    "lat": 45.4617222087225
+  },
+  {
+    "name": "Mozart / Waverly",
+    "lon": -73.6170123517513,
+    "lat": 45.5315236502754
+  },
+  {
+    "name": "LaSalle / Crawford",
+    "lon": -73.5825355053112,
+    "lat": 45.4379151651408
+  },
+  {
+    "name": "29e avenue / St-Zotique",
+    "lon": -73.5796880722046,
+    "lat": 45.5677656517291
+  },
+  {
+    "name": "de la Vérendrye / 75e avenue",
+    "lon": -73.6296605143889,
+    "lat": 45.4207055268055
+  },
+  {
+    "name": "Natatorium (LaSalle / Rolland)",
+    "lon": -73.575429797238,
+    "lat": 45.4443505862464
+  },
+  {
+    "name": "Francis / Fleury",
+    "lon": -73.6555677652359,
+    "lat": 45.5638723746367
+  },
+  {
+    "name": "Métro Plamondon (de Kent / Victoria)",
+    "lon": -73.6387186646789,
+    "lat": 45.4946867527979
+  },
+  {
+    "name": "Grand Boulevard / Sherbrooke",
+    "lon": -73.62334638834,
+    "lat": 45.4665982310562
+  },
+  {
+    "name": "Park Row O / Sherbrooke",
+    "lon": -73.6340725421906,
+    "lat": 45.4607293635325
+  },
+  {
+    "name": "Ontario / Ville-Marie",
+    "lon": -73.534934520776,
+    "lat": 45.5600195958545
+  },
+  {
+    "name": "Métro Cadillac (Cadillac / Sherbrooke)",
+    "lon": -73.5470798239839,
+    "lat": 45.5769814940544
+  },
+  {
+    "name": "de Marseille / de la Pépinière",
+    "lon": -73.5406994819641,
+    "lat": 45.5766515768136
+  },
+  {
+    "name": "26e avenue / Beaubien",
+    "lon": -73.5774926841259,
+    "lat": 45.5648558906471
+  },
+  {
+    "name": "Léa-Roback / Sir-Georges-Etienne-Cartier",
+    "lon": -73.5826894640923,
+    "lat": 45.4717036876084
+  },
+  {
+    "name": "Métro Monk (Allard / Briand)",
+    "lon": -73.5925090312958,
+    "lat": 45.4513329184227
+  },
+  {
+    "name": "Hamel / Sauriol",
+    "lon": -73.6533817648888,
+    "lat": 45.5615700817661
+  },
+  {
+    "name": "Richardson / Montmorency",
+    "lon": -73.5604364177925,
+    "lat": 45.4848854439473
+  },
+  {
+    "name": "d'Outremont / Ogilvy",
+    "lon": -73.6267618649072,
+    "lat": 45.5268700275082
+  },
+  {
+    "name": "St-André / Ste-Catherine",
+    "lon": -73.5580104589462,
+    "lat": 45.5162975408496
+  },
+  {
+    "name": "26e avenue / Bélanger",
+    "lon": -73.5851363092661,
+    "lat": 45.5672012369023
+  },
+  {
+    "name": "Legendre / André-Grasset",
+    "lon": -73.6382056278671,
+    "lat": 45.5585431972121
+  },
+  {
+    "name": "Fortune / Wellington",
+    "lon": -73.5588419437408,
+    "lat": 45.4778173180487
+  },
+  {
+    "name": "29e avenue / de Bellechasse",
+    "lon": -73.5723106563091,
+    "lat": 45.5654178250009
+  },
+  {
+    "name": "Lajeunesse / Villeray",
+    "lon": -73.6226865649223,
+    "lat": 45.5421817350758
+  },
+  {
+    "name": "Métro Henri-Bourassa (Henri-Bourassa / Millen)",
+    "lon": -73.6671616137028,
+    "lat": 45.5567510329728
+  },
+  {
+    "name": "Émile-Journault / Christophe-Colomb",
+    "lon": -73.6375235145624,
+    "lat": 45.5549730628778
+  },
+  {
+    "name": "6e avenue / Villeray",
+    "lon": -73.6058904463425,
+    "lat": 45.5587396204757
+  },
+  {
+    "name": "Union / René-Lévesque",
+    "lon": -73.5665827989578,
+    "lat": 45.502350361368
+  },
+  {
+    "name": "Pierre-de-Coubertin / Langelier",
+    "lon": -73.5353136062622,
+    "lat": 45.5803145464247
+  },
+  {
+    "name": "Canning / Notre-Dame",
+    "lon": -73.5702332854271,
+    "lat": 45.4863186440102
+  },
+  {
+    "name": "Lincoln / du Fort",
+    "lon": -73.5838267207146,
+    "lat": 45.4930651186314
+  },
+  {
+    "name": "Lincoln / St-Marc",
+    "lon": -73.5825741291046,
+    "lat": 45.4941684131003
+  },
+  {
+    "name": "Eadie / Galt",
+    "lon": -73.5901189846481,
+    "lat": 45.4629981085416
+  },
+  {
+    "name": "Jean-Talon / de l'Épée",
+    "lon": -73.623885512352,
+    "lat": 45.5279413517698
+  },
+  {
+    "name": "Métro Acadie (de l'Acadie / Beaumont)",
+    "lon": -73.6234429478645,
+    "lat": 45.5235747940001
+  },
+  {
+    "name": "Waverly / Beaumont",
+    "lon": -73.6160776019096,
+    "lat": 45.5311882598601
+  },
+  {
+    "name": "des Bassins / Rioux",
+    "lon": -73.5594427585602,
+    "lat": 45.4909964603654
+  },
+  {
+    "name": "Robert-Bourassa / Ste-Catherine",
+    "lon": -73.5700234398973,
+    "lat": 45.503254093199
+  },
+  {
+    "name": "Gilford / de la Roche",
+    "lon": -73.5820706979212,
+    "lat": 45.5302069240853
+  },
+  {
+    "name": "Centre ÉPIC (St-Zotique / 40e avenue)",
+    "lon": -73.5746213793755,
+    "lat": 45.5741470372199
+  },
+  {
+    "name": "Holy-Cross / Eadie",
+    "lon": -73.5907816886902,
+    "lat": 45.4564732411641
+  },
+  {
+    "name": "Ball / Bloomfield",
+    "lon": -73.6328709125519,
+    "lat": 45.5299969970634
+  },
+  {
+    "name": "Bishop / Ste-Catherine",
+    "lon": -73.5764560103416,
+    "lat": 45.496584392385
+  },
+  {
+    "name": "Jacques-Casault / Pierre-Dupaigne",
+    "lon": -73.6285150051117,
+    "lat": 45.5527074394089
+  },
+  {
+    "name": "Marquette / Fleury",
+    "lon": -73.6537874490023,
+    "lat": 45.5673520573657
+  },
+  {
+    "name": "Lockhart / Canora",
+    "lon": -73.6347223219764,
+    "lat": 45.5146365811173
+  },
+  {
+    "name": "Everett / Garnier",
+    "lon": -73.6122085154057,
+    "lat": 45.5475815310964
+  },
+  {
+    "name": "Panet / de Maisonneuve",
+    "lon": -73.5560961858209,
+    "lat": 45.5205669497634
+  },
+  {
+    "name": "MacDonald / Queen-Mary",
+    "lon": -73.631662130465,
+    "lat": 45.480356818428
+  },
+  {
+    "name": "Métro Beaudry (Beaudry / Ste-Catherine)",
+    "lon": -73.5559384524822,
+    "lat": 45.5188845317829
+  },
+  {
+    "name": "St-Hubert / René-Levesque",
+    "lon": -73.5568732023239,
+    "lat": 45.5144819716506
+  },
+  {
+    "name": "Hingston / Somerled",
+    "lon": -73.6342045666606,
+    "lat": 45.4735172240845
+  },
+  {
+    "name": "Métro Université de Montréal (Édouard-Montpetit / Louis-Collin)",
+    "lon": -73.6182689666748,
+    "lat": 45.5036399625721
+  },
+  {
+    "name": "Parc des Rapides (LaSalle / 6e avenue)",
+    "lon": -73.5930991591886,
+    "lat": 45.4294714374089
+  },
+  {
+    "name": "Métro Langelier (Langelier / Sherbrooke)",
+    "lon": -73.5424764454365,
+    "lat": 45.5828466318918
+  },
+  {
+    "name": "Bennett / Ste-Catherine",
+    "lon": -73.5326327383518,
+    "lat": 45.5531591505782
+  },
+  {
+    "name": "Valois / Ste-Catherine",
+    "lon": -73.5374526679516,
+    "lat": 45.5453208363312
+  },
+  {
+    "name": "St-Dominique / St-Viateur (nord)",
+    "lon": -73.5991587396893,
+    "lat": 45.5269937078815
+  },
+  {
+    "name": "St-Germain / de Rouen",
+    "lon": -73.5504573583603,
+    "lat": 45.5427538466773
+  },
+  {
+    "name": "Dollard / Van Horne",
+    "lon": -73.6159247159958,
+    "lat": 45.5189963532644
+  },
+  {
+    "name": "Thérèse-Lavoix-Roux / Wiseman",
+    "lon": -73.6191433668137,
+    "lat": 45.5221761249012
+  },
+  {
+    "name": "d'Anvers / Wiseman",
+    "lon": -73.6400398240221,
+    "lat": 45.5301430487181
+  },
+  {
+    "name": "Métro Laurier (Berri / St-Joseph)",
+    "lon": -73.5867261886597,
+    "lat": 45.5272310656401
+  },
+  {
+    "name": "8e avenue / Dandurand",
+    "lon": -73.5772217810154,
+    "lat": 45.5501135515617
+  },
+  {
+    "name": "St-Dominique / Bernard",
+    "lon": -73.6012225133891,
+    "lat": 45.5279333201525
+  },
+  {
+    "name": "Maguire / Henri-Julien",
+    "lon": -73.5934705665568,
+    "lat": 45.5270410960878
+  },
+  {
+    "name": "Fullum / Marie-Anne",
+    "lon": -73.5680392384529,
+    "lat": 45.5365054186122
+  },
+  {
+    "name": "de Gaspé / St-Viateur",
+    "lon": -73.5976084228787,
+    "lat": 45.5277923127543
+  },
+  {
+    "name": "Cartier / Masson",
+    "lon": -73.5834718402657,
+    "lat": 45.5380820268291
+  },
+  {
+    "name": "Cartier / Marie-Anne",
+    "lon": -73.5719016194344,
+    "lat": 45.5328041280603
+  },
+  {
+    "name": "Berri / Rachel",
+    "lon": -73.5772486031056,
+    "lat": 45.522750231183
+  },
+  {
+    "name": "Henri-Julien / Laurier",
+    "lon": -73.5902564879689,
+    "lat": 45.5257027626161
+  },
+  {
+    "name": "Aylmer / Prince-Arthur",
+    "lon": -73.5776978731155,
+    "lat": 45.5085668694744
+  },
+  {
+    "name": "Bourget / Notre-Dame",
+    "lon": -73.5815032944811,
+    "lat": 45.4794874398016
+  },
+  {
+    "name": "Guy / Barré",
+    "lon": -73.5662877559662,
+    "lat": 45.4897009285845
+  },
+  {
+    "name": "Labadie / du Parc",
+    "lon": -73.596937870625,
+    "lat": 45.5198687111242
+  },
+  {
+    "name": "Sewell / Roy",
+    "lon": -73.5765981674194,
+    "lat": 45.5146774394712
+  },
+  {
+    "name": "du Mont-Royal / Augustin-Frigon",
+    "lon": -73.5678005218506,
+    "lat": 45.5435578633615
+  },
+  {
+    "name": "de l'Esplanade / Beaubien",
+    "lon": -73.6119228601456,
+    "lat": 45.5283998385823
+  },
+  {
+    "name": "Grand Boulevard / de Terrebonne",
+    "lon": -73.6315727233887,
+    "lat": 45.4704242588115
+  },
+  {
+    "name": "Moïse-Picard / du Mont-Royal",
+    "lon": -73.563369512558,
+    "lat": 45.5503487214959
+  },
+  {
+    "name": "Parc Maisonneuve (Viau / Sherbrooke)",
+    "lon": -73.5555911064148,
+    "lat": 45.5649367933425
+  },
+  {
+    "name": "Laurier / St-Denis",
+    "lon": -73.5894392430782,
+    "lat": 45.5271540234837
+  },
+  {
+    "name": "de Maisonneuve / Mansfield (nord)",
+    "lon": -73.5733379423618,
+    "lat": 45.5023860795833
+  },
+  {
+    "name": "Peel / Ottawa",
+    "lon": -73.5599845647812,
+    "lat": 45.4941995535705
+  },
+  {
+    "name": "Métro Angrignon (Lamont / des Trinitaires)",
+    "lon": -73.6025619506836,
+    "lat": 45.4465045019204
+  },
+  {
+    "name": "Parc de Dieppe (Pierre-Dupuy)",
+    "lon": -73.5439610481262,
+    "lat": 45.5018634634356
+  },
+  {
+    "name": "Ottawa / William",
+    "lon": -73.5640628635883,
+    "lat": 45.4897272531843
+  },
+  {
+    "name": "Jogues / Allard",
+    "lon": -73.6003062129021,
+    "lat": 45.4500203237978
+  },
+  {
+    "name": "Shearer / Centre",
+    "lon": -73.5620632535211,
+    "lat": 45.4828250990486
+  },
+  {
+    "name": "Ropery / Augustin-Cantin",
+    "lon": -73.5686346888542,
+    "lat": 45.4809755262928
+  },
+  {
+    "name": "de la Côte St-Paul / St-Ambroise",
+    "lon": -73.5939178432454,
+    "lat": 45.467665653866
+  },
+  {
+    "name": "Greene / Workman",
+    "lon": -73.5793521628511,
+    "lat": 45.481069047932
+  },
+  {
+    "name": "Bibliothèque de Verdun (Brown / Bannantyne)",
+    "lon": -73.5776731000078,
+    "lat": 45.4487884154917
+  },
+  {
+    "name": "3e avenue / Wellington",
+    "lon": -73.5672327176508,
+    "lat": 45.4573043112196
+  },
+  {
+    "name": "Rielle / Wellington",
+    "lon": -73.5669925437105,
+    "lat": 45.4601583612584
+  },
+  {
+    "name": "Melrose / de Verdun",
+    "lon": -73.5723844664972,
+    "lat": 45.4538197937119
+  },
+  {
+    "name": "Gordon / de Verdun",
+    "lon": -73.571842610836,
+    "lat": 45.4612594161718
+  },
+  {
+    "name": "Dufour / de Chateaubriand",
+    "lon": -73.6171960830689,
+    "lat": 45.5415064709336
+  },
+  {
+    "name": "William / Robert-Bourassa",
+    "lon": -73.5593301057815,
+    "lat": 45.4971653400379
+  },
+  {
+    "name": "Drolet / Jarry",
+    "lon": -73.6299419403076,
+    "lat": 45.5419546323658
+  },
+  {
+    "name": "Lucien-L'Allier / St-Jacques",
+    "lon": -73.5685166716576,
+    "lat": 45.4935272681211
+  },
+  {
+    "name": "Lanaudière / Bélanger",
+    "lon": -73.6056505143642,
+    "lat": 45.5436508505306
+  },
+  {
+    "name": "St-Urbain / de la Gauchetière",
+    "lon": -73.561395406723,
+    "lat": 45.5070781281147
+  },
+  {
+    "name": "City Councillors / du President-Kennedy",
+    "lon": -73.571390658617,
+    "lat": 45.5062510325678
+  },
+  {
+    "name": "Richmond / des Bassins",
+    "lon": -73.5650506243837,
+    "lat": 45.4874834809123
+  },
+  {
+    "name": "Jeanne-Mance / René-Lévesque",
+    "lon": -73.5642009973526,
+    "lat": 45.5063713381299
+  },
+  {
+    "name": "Bourgeoys / Favard",
+    "lon": -73.5559210181236,
+    "lat": 45.4799304206573
+  },
+  {
+    "name": "McKenna / Édouard-Montpetit",
+    "lon": -73.6205635964871,
+    "lat": 45.5011643627571
+  },
+  {
+    "name": "Beaudry / Sherbrooke",
+    "lon": -73.5653945803642,
+    "lat": 45.5230349331071
+  },
+  {
+    "name": "Bishop / de Maisonneuve",
+    "lon": -73.5777654405865,
+    "lat": 45.4972042276631
+  },
+  {
+    "name": "Montcalm / Ontario",
+    "lon": -73.5622322559357,
+    "lat": 45.5210861525022
+  },
+  {
+    "name": "Michelet / Jean-Talon",
+    "lon": -73.58353972435,
+    "lat": 45.5762782028553
+  },
+  {
+    "name": "St-Dominique / Gounod",
+    "lon": -73.6277800798416,
+    "lat": 45.5385915732697
+  },
+  {
+    "name": "Jean-Langlois / Fullum",
+    "lon": -73.5457527742256,
+    "lat": 45.5264999830002
+  },
+  {
+    "name": "Joseph-Manseau / René-Levesque",
+    "lon": -73.5768234729767,
+    "lat": 45.491686521008
+  },
+  {
+    "name": "St-Antoine / Robert-Bourassa",
+    "lon": -73.5630276799657,
+    "lat": 45.499952672126
+  },
+  {
+    "name": "du President-Kennedy / Union",
+    "lon": -73.5718788206577,
+    "lat": 45.5051022424836
+  },
+  {
+    "name": "St-Hubert / de Maisonneuve (nord)",
+    "lon": -73.560496866703,
+    "lat": 45.5161321498072
+  },
+  {
+    "name": "Jeanne-d'Arc / Ontario",
+    "lon": -73.5418742895126,
+    "lat": 45.5495976788718
+  },
+  {
+    "name": "Graham / Brookfield",
+    "lon": -73.6298561096191,
+    "lat": 45.5202224107246
+  },
+  {
+    "name": "Canora / Cornwall",
+    "lon": -73.6432413384318,
+    "lat": 45.5166429457878
+  },
+  {
+    "name": "Métro Lionel-Groulx (St-Jacques / Atwater)",
+    "lon": -73.5797583685417,
+    "lat": 45.4829581614922
+  },
+  {
+    "name": "McTavish / Sherbrooke",
+    "lon": -73.575894087553,
+    "lat": 45.5027761586181
+  },
+  {
+    "name": "Fairmount / Hutchison",
+    "lon": -73.5982655640873,
+    "lat": 45.5196906418493
+  },
+  {
+    "name": "de la Cathédrale / René-Lévesque",
+    "lon": -73.5693196766442,
+    "lat": 45.4991616948139
+  },
+  {
+    "name": "Place des Festivals (du Président-Kennedy / de Bleury)",
+    "lon": -73.569324016571,
+    "lat": 45.5076439296589
+  },
+  {
+    "name": "René-Lévesque / St-Jean-Baptiste",
+    "lon": -73.5006541013718,
+    "lat": 45.6414266090109
+  },
+  {
+    "name": "Aréna Rodrigue-Gilbert (du Tricentenaire / de Montigny)",
+    "lon": -73.5004127025604,
+    "lat": 45.6514058391536
+  },
+  {
+    "name": "du Tricentenaire / Prince-Albert",
+    "lon": -73.4919154644013,
+    "lat": 45.6495458844573
+  },
+  {
+    "name": "de St-Firmin / Fleury",
+    "lon": -73.6517858505249,
+    "lat": 45.5706247220784
+  },
+  {
+    "name": "Fleury / Sackville",
+    "lon": -73.6462698876858,
+    "lat": 45.5769144155718
+  },
+  {
+    "name": "St-Cuthbert / Clark",
+    "lon": -73.5774430632591,
+    "lat": 45.515671683549
+  },
+  {
+    "name": "Metcalfe / de Maisonneuve",
+    "lon": -73.5742749599831,
+    "lat": 45.5017703435353
+  },
+  {
+    "name": "Chabanel / de l'Esplanade",
+    "lon": -73.6528226273231,
+    "lat": 45.5413021142401
+  },
+  {
+    "name": "Chabanel / du Parc",
+    "lon": -73.6548838019371,
+    "lat": 45.5383076545955
+  },
+  {
+    "name": "Wilfrid-Pelletier / Joseph-Renaud",
+    "lon": -73.5535517987046,
+    "lat": 45.6049460199059
+  },
+  {
+    "name": "Grey / Sherbrooke",
+    "lon": -73.6064726114273,
+    "lat": 45.476510756895
+  },
+  {
+    "name": "Union / Ste-Catherine",
+    "lon": -73.5697022080421,
+    "lat": 45.5040272131431
+  },
+  {
+    "name": "des Jockeys / Décarie",
+    "lon": -73.6544948816299,
+    "lat": 45.4940443210934
+  },
+  {
+    "name": "Métro de la Savane (de Sorel / Labarre)",
+    "lon": -73.6601060628891,
+    "lat": 45.5007636977828
+  },
+  {
+    "name": "Graham / Kindersley",
+    "lon": -73.6469498276711,
+    "lat": 45.5140806966414
+  },
+  {
+    "name": "St-Joseph / 8e avenue Lachine",
+    "lon": -73.6711044609547,
+    "lat": 45.4315189141351
+  },
+  {
+    "name": "8e avenue / Notre-Dame Lachine",
+    "lon": -73.670798689127,
+    "lat": 45.4349871554059
+  },
+  {
+    "name": "Parc St-Louis (St-Joseph / 34e avenue)",
+    "lon": -73.6934915184975,
+    "lat": 45.4328398407261
+  },
+  {
+    "name": "Victoria / 18e avenue Lachine",
+    "lon": -73.6801904439926,
+    "lat": 45.4357935058878
+  },
+  {
+    "name": "St-Joseph / 21e avenue Lachine",
+    "lon": -73.6843639612198,
+    "lat": 45.4336038723875
+  },
+  {
+    "name": "Gagne / LaSalle",
+    "lon": -73.601194024086,
+    "lat": 45.4224514071559
+  },
+  {
+    "name": "Mairie d'arrondissement LaSalle (Dupras / Jeannette)",
+    "lon": -73.6628097295761,
+    "lat": 45.4291669683115
+  },
+  {
+    "name": "Parc Lacharité (Latour / Forget)",
+    "lon": -73.6233854863985,
+    "lat": 45.4177374810853
+  },
+  {
+    "name": "LaSalle / 37e avenue",
+    "lon": -73.6129005253315,
+    "lat": 45.4162946615054
+  },
+  {
+    "name": "Parc Lefebvre (Hardy / Dollard)",
+    "lon": -73.6362961520717,
+    "lat": 45.4338670803965
+  },
+  {
+    "name": "Casgrain / Maguire",
+    "lon": -73.5957657695144,
+    "lat": 45.5262176474985
+  },
+  {
+    "name": "Smith / Peel",
+    "lon": -73.5564105212688,
+    "lat": 45.49276061084
+  },
+  {
+    "name": "Métro Radisson (Sherbrooke / des Groseilliers)",
+    "lon": -73.5396561026573,
+    "lat": 45.5891750041871
+  },
+  {
+    "name": "Métro Honoré-Beaugrand (Sherbrooke / Honoré-Beaugrand)",
+    "lon": -73.5352636687821,
+    "lat": 45.5968562793505
+  },
+  {
+    "name": "Parc Félix-Leclerc (François-Boivin / St-Zotique)",
+    "lon": -73.5627552866936,
+    "lat": 45.5914549914687
+  },
+  {
+    "name": "Ste-Claire / Baldwin",
+    "lon": -73.5246171911422,
+    "lat": 45.601435943187
+  },
+  {
+    "name": "Duchesneau / de Marseille",
+    "lon": -73.5227389808279,
+    "lat": 45.6096262782622
+  },
+  {
+    "name": "Pierre-de-Coubertin / Aird",
+    "lon": -73.5483035445213,
+    "lat": 45.559031065393
+  },
+  {
+    "name": "Liébert / Hochelaga",
+    "lon": -73.5235279798508,
+    "lat": 45.5958745749018
+  },
+  {
+    "name": "University / Des Pins",
+    "lon": -73.5799375762508,
+    "lat": 45.5080970254618
+  },
+  {
+    "name": "des Récollets / Martial",
+    "lon": -73.640675470233,
+    "lat": 45.590916779468
+  },
+  {
+    "name": "Dollard / Bernard",
+    "lon": -73.6114226281643,
+    "lat": 45.5167826988072
+  },
+  {
+    "name": "Rosemont / Viau",
+    "lon": -73.5666632652283,
+    "lat": 45.5683302167486
+  },
+  {
+    "name": "41e avenue / Rosemont",
+    "lon": -73.5643149912357,
+    "lat": 45.5717897766696
+  },
+  {
+    "name": "Jeanne-Mance / Beaubien",
+    "lon": -73.6122997105122,
+    "lat": 45.5276500979602
+  },
+  {
+    "name": "Ste-Croix / Tassé",
+    "lon": -73.6852204055049,
+    "lat": 45.5195518813853
+  },
+  {
+    "name": "Gilford / Papineau",
+    "lon": -73.5782369971275,
+    "lat": 45.5343936461316
+  },
+  {
+    "name": "Métro du Collège (Cartier / Décarie)",
+    "lon": -73.6729645729065,
+    "lat": 45.5084390497917
+  },
+  {
+    "name": "Montpellier / Stinson",
+    "lon": -73.6665337086379,
+    "lat": 45.5195232737671
+  },
+  {
+    "name": "Notre-Dame-de-Grâce / Westmount",
+    "lon": -73.611223083044,
+    "lat": 45.4804670643798
+  },
+  {
+    "name": "Jean-Brillant / Decelles",
+    "lon": -73.619355602782,
+    "lat": 45.4983196253875
+  },
+  {
+    "name": "de Maisonneuve / Wood",
+    "lon": -73.5880705118507,
+    "lat": 45.4881979380584
+  },
+  {
+    "name": "O'Brien / Poirier",
+    "lon": -73.6914396286011,
+    "lat": 45.5225248411379
+  },
+  {
+    "name": "Gilford / Parthenais",
+    "lon": -73.5748085007799,
+    "lat": 45.5378294372357
+  },
+  {
+    "name": "de Lisieux / Jean-Talon",
+    "lon": -73.5816809535027,
+    "lat": 45.5793493704308
+  },
+  {
+    "name": "Parc Ferland (Belleherbe / Albanel)",
+    "lon": -73.5952985286713,
+    "lat": 45.5957379802468
+  },
+  {
+    "name": "Plymouth / Chem.Eden",
+    "lon": -73.6604788899422,
+    "lat": 45.5064888237822
+  },
+  {
+    "name": "Sanguinet / Emery",
+    "lon": -73.5643994808197,
+    "lat": 45.5141173471708
+  },
+  {
+    "name": "Turgeon / Notre-Dame",
+    "lon": -73.5819894075394,
+    "lat": 45.4788885280721
+  },
+  {
+    "name": "Parc Dan-Hanganu (Elgar / de l'Île-des-Sœurs)",
+    "lon": -73.546804189682,
+    "lat": 45.4568231875367
+  },
+  {
+    "name": "LaSalle / Godin",
+    "lon": -73.572199344635,
+    "lat": 45.4469344848464
+  },
+  {
+    "name": "Hickson / Wellington",
+    "lon": -73.5671246051788,
+    "lat": 45.464826206909
+  },
+  {
+    "name": "Argyle / Bannantyne",
+    "lon": -73.5768241435289,
+    "lat": 45.4532398973566
+  },
+  {
+    "name": "St-Jacques / des Seigneurs",
+    "lon": -73.5719338645504,
+    "lat": 45.4891952005596
+  },
+  {
+    "name": "Métro de Castelnau (de Castelnau / St-Dominique)",
+    "lon": -73.6194357275963,
+    "lat": 45.5358309376227
+  },
+  {
+    "name": "Léonard-de-Vinci / Villeray",
+    "lon": -73.5998260974884,
+    "lat": 45.5658196726872
+  },
+  {
+    "name": "Adam / d'Orleans",
+    "lon": -73.5385885834694,
+    "lat": 45.5473317039042
+  },
+  {
+    "name": "Melville / de Maisonneuve",
+    "lon": -73.5953789949417,
+    "lat": 45.4818401935937
+  },
+  {
+    "name": "Parc Montcalm (Parkway / Montcalm)",
+    "lon": -73.76111805439,
+    "lat": 45.5349873553052
+  },
+  {
+    "name": "Parc Chopin (Dumouchel / Tessier)",
+    "lon": -73.7370860205192,
+    "lat": 45.570726609303
+  },
+  {
+    "name": "Parc St-Claude (7e Avenue / 8e rue)",
+    "lon": -73.6918634176254,
+    "lat": 45.5620658526388
+  },
+  {
+    "name": "Parc Henri-Dunant (Léger / Henri-Dunant)",
+    "lon": -73.6752020941276,
+    "lat": 45.5684396189304
+  },
+  {
+    "name": "15e Rue / Robin",
+    "lon": -73.6985099315643,
+    "lat": 45.5593773816831
+  },
+  {
+    "name": "Montmorency / Legrand",
+    "lon": -73.7093192338944,
+    "lat": 45.5541705572241
+  },
+  {
+    "name": "Laird / Glencoe",
+    "lon": -73.6423079968154,
+    "lat": 45.5061915846073
+  },
+  {
+    "name": "de Gaspé / Marmier",
+    "lon": -73.6016694456339,
+    "lat": 45.5296681740247
+  },
+  {
+    "name": "Cégep Marie-Victorin",
+    "lon": -73.6060112714768,
+    "lat": 45.6174997831281
+  },
+  {
+    "name": "Hôpital Sacré-Coeur (Forbes)",
+    "lon": -73.7136054039002,
+    "lat": 45.5319435900764
+  },
+  {
+    "name": "Pratt / Bates",
+    "lon": -73.6263155937195,
+    "lat": 45.5169478236443
+  },
+  {
+    "name": "Parc Van Horne (de la Peltrie / de Westbury)",
+    "lon": -73.6385223269463,
+    "lat": 45.4904944218329
+  },
+  {
+    "name": "Métro Place Saint-Henri (Charlebois / St-Ferdinand)",
+    "lon": -73.5865679383278,
+    "lat": 45.4768991344144
+  },
+  {
+    "name": "de Léry / Sherbrooke",
+    "lon": -73.5582625865936,
+    "lat": 45.5409997166324
+  },
+  {
+    "name": "Parc de Beauséjour (Gouin / Henri-d'Arles)",
+    "lon": -73.730423,
+    "lat": 45.526765
+  },
+  {
+    "name": "Parc nature de l'Île-de-la-Visitation (Gouin / Bruchési)",
+    "lon": -73.6559540033341,
+    "lat": 45.5783318462393
+  },
+  {
+    "name": "Basile-Routhier / Chabanel",
+    "lon": -73.6476740241051,
+    "lat": 45.549846830745
+  },
+  {
+    "name": "Parc Georges St-Pierre (Oxford / Upper Lachine)",
+    "lon": -73.6094391345978,
+    "lat": 45.4688799592981
+  },
+  {
+    "name": "Parc de la Confédération (Fielding / West Hill)",
+    "lon": -73.6400216817856,
+    "lat": 45.4718819935861
+  },
+  {
+    "name": "Souligny / Desmarteau",
+    "lon": -73.5161183774471,
+    "lat": 45.6044408997412
+  },
+  {
+    "name": "des Ormeaux / de Grosbois",
+    "lon": -73.534369468689,
+    "lat": 45.6059017319065
+  },
+  {
+    "name": "Parc MacDonald (Clanranald / Isabella)",
+    "lon": -73.6347082843349,
+    "lat": 45.4827414838037
+  },
+  {
+    "name": "Parc Reine-Élizabeth (Penniston / Crawford)",
+    "lon": -73.5917365550995,
+    "lat": 45.4391446525581
+  },
+  {
+    "name": "Parc Labelle (LaSalle / Henri-Duhamel)",
+    "lon": -73.5699999332428,
+    "lat": 45.4723841979956
+  },
+  {
+    "name": "Louvain / d'Iberville",
+    "lon": -73.6337209743942,
+    "lat": 45.5693971587947
+  },
+  {
+    "name": "Beurling / Godin",
+    "lon": -73.5838186740875,
+    "lat": 45.4479158121585
+  },
+  {
+    "name": "Parc Loyola (Doherty / Somerled)",
+    "lon": -73.6446967720985,
+    "lat": 45.4597412041814
+  },
+  {
+    "name": "de Chateaubriand / Jarry",
+    "lon": -73.6267367005348,
+    "lat": 45.5458867229656
+  },
+  {
+    "name": "de St-Firmin / Sauvé",
+    "lon": -73.6458816379309,
+    "lat": 45.5681622574948
+  },
+  {
+    "name": "Parc Marlborough (Beauzèle / Robichaud)",
+    "lon": -73.721678853035,
+    "lat": 45.5223414981788
+  },
+  {
+    "name": "Place Rodolphe-Rousseau (Gohier / Édouard-Laurin)",
+    "lon": -73.6824984848499,
+    "lat": 45.5129938566323
+  },
+  {
+    "name": "du Marché Central / Crémazie",
+    "lon": -73.6488837003708,
+    "lat": 45.533417405999
+  },
+  {
+    "name": "Cégep André-Laurendeau (Lapierre)",
+    "lon": -73.6057752370834,
+    "lat": 45.4360551210455
+  },
+  {
+    "name": "Terminus Newman (Airlie / Lafleur)",
+    "lon": -73.6495991796255,
+    "lat": 45.4250596661507
+  },
+  {
+    "name": "du Canal / McLaughlin",
+    "lon": -73.6694884300232,
+    "lat": 45.4296921411838
+  },
+  {
+    "name": "St-Antoine / 19e avenue",
+    "lon": -73.6814623475402,
+    "lat": 45.4399380343611
+  },
+  {
+    "name": "Lévesque O / 91e Avenue",
+    "lon": -73.7480498851437,
+    "lat": 45.5307683340013
+  },
+  {
+    "name": "8043_SWAP_EBS",
+    "lon": 0,
+    "lat": 0
+  },
+  {
+    "name": "Monk / Jacques-Hertel",
+    "lon": -73.5962715373171,
+    "lat": 45.459274136279
+  },
+  {
+    "name": "Egan / Laurendeau",
+    "lon": -73.589185914052,
+    "lat": 45.452907927684
+  },
+  {
+    "name": "Saint-Rémi / Valois",
+    "lon": -73.7208259105682,
+    "lat": 45.5839617903519
+  },
+  {
+    "name": "Parc Sauvé (Balzac / de Bayonne)",
+    "lon": -73.6365795136044,
+    "lat": 45.5988803747107
+  },
+  {
+    "name": "La Fontaine / Panet",
+    "lon": -73.559216624144,
+    "lat": 45.5220590178438
+  },
+  {
+    "name": "Provost / 16e avenue",
+    "lon": -73.6784309148789,
+    "lat": 45.4420068910815
+  },
+  {
+    "name": "de Côme / Houel",
+    "lon": -73.5771010816097,
+    "lat": 45.5880147096074
+  },
+  {
+    "name": "Lapierre / Serge",
+    "lon": -73.6202162504196,
+    "lat": 45.4385440509973
+  },
+  {
+    "name": "Duvernay / Charlevoix",
+    "lon": -73.5748775303364,
+    "lat": 45.4820973051128
+  },
+  {
+    "name": "BIXI K5",
+    "lon": -73.6013978719711,
+    "lat": 45.5302976335879
+  },
+  {
+    "name": "McCulloch / de la Côte Ste-Catherine",
+    "lon": -73.6006093025208,
+    "lat": 45.5157750538533
+  },
+  {
+    "name": "Édouard-Montpetit / Victoria",
+    "lon": -73.629968365567,
+    "lat": 45.4911721623741
+  },
+  {
+    "name": "Langelier / Marie-Victorin",
+    "lon": -73.6121406313214,
+    "lat": 45.6144542591322
+  },
+  {
+    "name": "22e avenue / Everett",
+    "lon": -73.5942685604096,
+    "lat": 45.5670383427187
+  },
+  {
+    "name": "Cartier / 64e avenue",
+    "lon": -73.7284454104793,
+    "lat": 45.5418000218922
+  },
+  {
+    "name": "Gare d'autocars de Montréal (Berri / Ontario)",
+    "lon": -73.5642573237419,
+    "lat": 45.5169262103195
+  },
+  {
+    "name": "de Callières / d'Auvergne",
+    "lon": -73.6690217256546,
+    "lat": 45.5934219786986
+  },
+  {
+    "name": "Gilford / St-Denis",
+    "lon": -73.5855889320374,
+    "lat": 45.5249761296063
+  },
+  {
+    "name": "Parc Chenier (de l'Aréna / Chenier)",
+    "lon": -73.5432904958725,
+    "lat": 45.6024864963857
+  },
+  {
+    "name": "Gloria / Dollard",
+    "lon": -73.633883446455,
+    "lat": 45.4297109644935
+  },
+  {
+    "name": "Parc Dixie (Dixie / 54e avenue)",
+    "lon": -73.7177011370659,
+    "lat": 45.4425526454026
+  },
+  {
+    "name": "St-Philippe / St-Ambroise",
+    "lon": -73.5818552970886,
+    "lat": 45.4740638229275
+  },
+  {
+    "name": "Parc Atwater (Saint-Charles)",
+    "lon": -73.5731447241051,
+    "lat": 45.4773008834369
+  },
+  {
+    "name": "Bégin / du Parc",
+    "lon": -73.665079548955,
+    "lat": 45.6079086501995
+  },
+  {
+    "name": "de Bordeaux / Rachel",
+    "lon": -73.5676998398049,
+    "lat": 45.5320753229761
+  },
+  {
+    "name": "de Bordeaux / St-Zotique",
+    "lon": -73.5986633598805,
+    "lat": 45.5465343157011
+  },
+  {
+    "name": "de Châteaubriand / Beaubien",
+    "lon": -73.60346686095,
+    "lat": 45.5353317061024
+  },
+  {
+    "name": "Messier / St-Joseph",
+    "lon": -73.5760563611984,
+    "lat": 45.5394606396559
+  },
+  {
+    "name": "Fullum / Ontario",
+    "lon": -73.5548669,
+    "lat": 45.5303174
+  },
+  {
+    "name": "Travaux publics LaSalle (Cordner / Léger)",
+    "lon": -73.6244836449623,
+    "lat": 45.4452719287612
+  },
+  {
+    "name": "2e avenue / Jean-Talon",
+    "lon": -73.6005583991573,
+    "lat": 45.555543569445
+  },
+  {
+    "name": "CHU Ste-Justine (de la Côte Ste-Catherine / Hudson)",
+    "lon": -73.6228394508362,
+    "lat": 45.5039816854912
+  },
+  {
+    "name": "Durocher / Beaumont",
+    "lon": -73.619199693203,
+    "lat": 45.5279977233007
+  },
+  {
+    "name": "des Récollets / Fleury",
+    "lon": -73.6347109079361,
+    "lat": 45.5853884287765
+  },
+  {
+    "name": "Ouimet / Goineau",
+    "lon": -73.687995672226,
+    "lat": 45.5750482337469
+  },
+  {
+    "name": "Ateliers municipaux de St-Laurent (Cavendish / Poirier)",
+    "lon": -73.7111860513687,
+    "lat": 45.506175841461
+  },
+  {
+    "name": "Rousselot / Jarry",
+    "lon": -73.6208868026733,
+    "lat": 45.5508197921185
+  },
+  {
+    "name": "Centre des loisirs (Tassé / Grenet)",
+    "lon": -73.6914490163326,
+    "lat": 45.5147342941666
+  },
+  {
+    "name": "Parc St-Laurent (Salk / Thomas-Chapais)",
+    "lon": -73.6287838,
+    "lat": 45.6062348
+  },
+  {
+    "name": "Parc Molson (d'Iberville / Beaubien)",
+    "lon": -73.5919816419482,
+    "lat": 45.549022304554
+  },
+  {
+    "name": "Parc St-Laurent (Dutrisac)",
+    "lon": -73.6891114711762,
+    "lat": 45.5259138181523
+  },
+  {
+    "name": "Parc Beaulac (Élizabeth)",
+    "lon": -73.6779514700174,
+    "lat": 45.5200557245067
+  },
+  {
+    "name": "CHSLD St-Michel (8e avenue / Jarry)",
+    "lon": -73.610512,
+    "lat": 45.5616903
+  },
+  {
+    "name": "Parc Wilfrid-Bastien (Lacordaire / des Galets)",
+    "lon": -73.5952181,
+    "lat": 45.5864002
+  },
+  {
+    "name": "Hôpital Santa Cabrini (de Pontoise / d'Évreux)",
+    "lon": -73.5726099908516,
+    "lat": 45.5813540339115
+  },
+  {
+    "name": "Mairie d'arrondissement Montréal-Nord (Hébert / de Charleroi)",
+    "lon": -73.6376720666885,
+    "lat": 45.5939850348704
+  },
+  {
+    "name": "Parc LaSalle (10e avenue / Victoria)",
+    "lon": -73.6727392673492,
+    "lat": 45.4380555038418
+  },
+  {
+    "name": "Parc Stoney-Point (St-Joseph / 47e avenue)",
+    "lon": -73.7083697319031,
+    "lat": 45.4365682707122
+  },
+  {
+    "name": "Masson / Molson",
+    "lon": -73.5769768618047,
+    "lat": 45.5443459324525
+  },
+  {
+    "name": "Bibliothèque Jean-Corbeil (Goncourt / Place Montrichard)",
+    "lon": -73.5579303,
+    "lat": 45.6027276
+  },
+  {
+    "name": "Aréna Chaumont (Chaumont / des Ormeaux)",
+    "lon": -73.5467344522476,
+    "lat": 45.610926628992
+  },
+  {
+    "name": "Parc Chamberland (Dorais / de l'Église)",
+    "lon": -73.689113,
+    "lat": 45.502989
+  },
+  {
+    "name": "Bassin olympique (Chemin du Chenal le Moyne)",
+    "lon": -73.5272455215454,
+    "lat": 45.5169025120042
+  },
+  {
+    "name": "Parc Noel-Nord (Toupin / Keller)",
+    "lon": -73.7266141176224,
+    "lat": 45.5175830637425
+  },
+  {
+    "name": "Parc du Bois-Franc (de l'Équateur / des Andes)",
+    "lon": -73.7130609154701,
+    "lat": 45.513177582466
+  },
+  {
+    "name": "Parc Grovehill (St-Antoine / Ivan-Franko)",
+    "lon": -73.6948782205582,
+    "lat": 45.439823821004
+  },
+  {
+    "name": "Parc Summerlea (53e avenue / St-Joseph)",
+    "lon": -73.7154668569565,
+    "lat": 45.4383671393304
+  },
+  {
+    "name": "Parc Kirkland (des Érables / Boyer)",
+    "lon": -73.6507994681597,
+    "lat": 45.4460609217821
+  },
+  {
+    "name": "Métro Montmorency (de l'Avenir)",
+    "lon": -73.7194204330444,
+    "lat": 45.5581429929197
+  },
+  {
+    "name": "Métro Cartier (des Laurentides)",
+    "lon": -73.6812525987625,
+    "lat": 45.5600744093714
+  },
+  {
+    "name": "Parc du Mail (Bois de Coulonges / du Mail)",
+    "lon": -73.5459673404694,
+    "lat": 45.5983349812419
+  },
+  {
+    "name": "Marché Jean-Talon (Casgrain / Shamrock)",
+    "lon": -73.6154821515083,
+    "lat": 45.535190061635
+  },
+  {
+    "name": "Métro de la Concorde (Léo-Lacombe)",
+    "lon": -73.7091851234436,
+    "lat": 45.5604898518365
+  },
+  {
+    "name": "Bibliothèque d'Ahuntsic (Lajeunesse / Fleury)",
+    "lon": -73.66225451231,
+    "lat": 45.5534000891078
+  },
+  {
+    "name": "La Tour de Montréal (Pierre-de-Coubertin / Bennett)",
+    "lon": -73.5515543818474,
+    "lat": 45.559705268059
+  },
+  {
+    "name": "Parc d'Antioche (Place d'Antioche / St-Zotique)",
+    "lon": -73.5596626996994,
+    "lat": 45.5956658412437
+  },
+  {
+    "name": "Hôpital Notre-Dame (Alexandre-DeSève)",
+    "lon": -73.5618961509499,
+    "lat": 45.5251841212419
+  },
+  {
+    "name": "Fabrik8 (Waverly / Jean-Talon)",
+    "lon": -73.620822429657,
+    "lat": 45.5333072571942
+  },
+  {
+    "name": "Terminus Le Carrefour (Terry-Fox / Le Carrefour)",
+    "lon": -73.7468728423119,
+    "lat": 45.5684203463861
+  },
+  {
+    "name": "LaSalle / 90e avenue",
+    "lon": -73.6451876163483,
+    "lat": 45.417745838155
+  },
+  {
+    "name": "Parc Beaubien Outremont (Stuart / St-Viateur)",
+    "lon": -73.6082750558853,
+    "lat": 45.5159696949223
+  },
+  {
+    "name": "HEC (Decelles / Jean-Brillant)",
+    "lon": -73.6192533373833,
+    "lat": 45.4977228298998
+  },
+  {
+    "name": "Parc Olympique (Pie-IX / Sherbrooke)",
+    "lon": -73.5537028312683,
+    "lat": 45.554824549823
+  },
+  {
+    "name": "de Chenonceau / Chomedey",
+    "lon": -73.75448,
+    "lat": 45.56157
+  },
+  {
+    "name": "Mayfield / St-Martin O",
+    "lon": -73.7582266330719,
+    "lat": 45.5530175412486
+  },
+  {
+    "name": "Parc Hébert (Colbert / Provencher)",
+    "lon": -73.5937046259642,
+    "lat": 45.57237805962
+  },
+  {
+    "name": "Parc Garibaldi (Liénart / Bélanger)",
+    "lon": -73.570396900177,
+    "lat": 45.58647648018
+  },
+  {
+    "name": "Alton-Goldbloom / Notre-Dame",
+    "lon": -73.7378767132759,
+    "lat": 45.5450260134039
+  },
+  {
+    "name": "Parc Charleroi (Alfred / Louis-Francoeur)",
+    "lon": -73.6236025393009,
+    "lat": 45.5995347215651
+  },
+  {
+    "name": "Parc Aimé-Léonard (Gouin / Ste-Gertrude)",
+    "lon": -73.6385062336922,
+    "lat": 45.6083582096972
+  },
+  {
+    "name": "Parc Maurice-Bélanger (Hébert / Denommée)",
+    "lon": -73.6317182332277,
+    "lat": 45.5877138098252
+  },
+  {
+    "name": "Parc Émilie-Gamelin (St-Hubert / de Maisonneuve sud)",
+    "lon": -73.5600838065147,
+    "lat": 45.5158683512632
+  },
+  {
+    "name": "Cégep du Vieux-Montréal (Ontario / de l'Hôtel-de-Ville)",
+    "lon": -73.5659866780043,
+    "lat": 45.5140122264578
+  },
+  {
+    "name": "Parc du Père-Marquette (de Bellechasse / de Lanaudière)",
+    "lon": -73.5952187329531,
+    "lat": 45.539306918976
+  },
+  {
+    "name": "Gare St-Michel / Montréal-Nord (Pie-IX / 56e)",
+    "lon": -73.629787042737,
+    "lat": 45.5831978219138
+  },
+  {
+    "name": "IUSMM (Georges-Villeneuve)",
+    "lon": -73.529691696167,
+    "lat": 45.5866104283881
+  },
+  {
+    "name": "Parc Eusèbe-Ménard (Gouin / St-Vital)",
+    "lon": -73.6487482488155,
+    "lat": 45.5925395087507
+  },
+  {
+    "name": "CHSLD Joseph-François-Perrault (St-Michel / Everett)",
+    "lon": -73.6014595627785,
+    "lat": 45.5596973452857
+  },
+  {
+    "name": "Mairie d'arrondissement St-Laurent (Beaudet / Marcel-Laurin)",
+    "lon": -73.6818480491638,
+    "lat": 45.5068241558567
+  },
+  {
+    "name": "Hochelaga / de l'Assomption",
+    "lon": -73.5394381731749,
+    "lat": 45.5668830910952
+  },
+  {
+    "name": "Gare Montpellier (Muir / de la Côte-Vertu)",
+    "lon": -73.6716992408037,
+    "lat": 45.5237404714714
+  },
+  {
+    "name": "Bibliothèque du Vieux-St-Laurent (de l'Église / Filiatrault)",
+    "lon": -73.676124215126,
+    "lat": 45.5128432867559
+  },
+  {
+    "name": "Gare du Ruisseau (Dutrisac / Henri-Bourassa)",
+    "lon": -73.6925453692675,
+    "lat": 45.5281437164951
+  },
+  {
+    "name": "Métro St-Laurent (de Maisonneuve / St-Laurent)",
+    "lon": -73.5651209950447,
+    "lat": 45.5107482179892
+  },
+  {
+    "name": "Parc Nicolas-Tillemont (des Érables / Villeray)",
+    "lon": -73.6125521577196,
+    "lat": 45.554636533586
+  },
+  {
+    "name": "BAnQ (Berri)",
+    "lon": -73.5629195719957,
+    "lat": 45.5160138767067
+  },
+  {
+    "name": "Parc Ottawa (de Belleville / Fleury)",
+    "lon": -73.6412434,
+    "lat": 45.58116
+  },
+  {
+    "name": "CHSLD Robert Cliche (de Bellechasse / 16e avenue)",
+    "lon": -73.579191,
+    "lat": 45.557568
+  },
+  {
+    "name": "Collège de Rosemont (Beaubien / 15e avenue)",
+    "lon": -73.5838012397289,
+    "lat": 45.5577499083824
+  },
+  {
+    "name": "Parc Armand-Bombardier (Perras / Armand-Bombardier)",
+    "lon": -73.5961118,
+    "lat": 45.6391233
+  },
+  {
+    "name": "de la Sorbonne / du Rousillon",
+    "lon": -73.6887601017952,
+    "lat": 45.5805917777244
+  },
+  {
+    "name": "Pierre-Péladeau / du Centropolis",
+    "lon": -73.7437064945698,
+    "lat": 45.5625117521967
+  },
+  {
+    "name": "Jeanne-Mance / St-Martin O",
+    "lon": -73.7479537725449,
+    "lat": 45.5572957544722
+  },
+  {
+    "name": "de Grenoble / de Cassis",
+    "lon": -73.7049271166325,
+    "lat": 45.5788971951411
+  },
+  {
+    "name": "Le Corbusier / St-Martin O",
+    "lon": -73.7319054454565,
+    "lat": 45.5650067174075
+  },
+  {
+    "name": "McNamara / St-Martin O",
+    "lon": -73.7224888801575,
+    "lat": 45.5702379298762
+  },
+  {
+    "name": "Préfontaine / Marcel-Pépin",
+    "lon": -73.5594206303358,
+    "lat": 45.5436538004051
+  },
+  {
+    "name": "Keller / Cousineau",
+    "lon": -73.7138856947422,
+    "lat": 45.5235502029293
+  },
+  {
+    "name": "de Chambly / de Rouen",
+    "lon": -73.5489217936993,
+    "lat": 45.5470496637535
+  },
+  {
+    "name": "Hôpital Général Juif (de la Côte-Ste-Catherine / Légaré)",
+    "lon": -73.6298386752605,
+    "lat": 45.4962414054328
+  },
+  {
+    "name": "Parc Ernest-Rouleau (Gouin)",
+    "lon": -73.6163149774075,
+    "lat": 45.6313126977234
+  },
+  {
+    "name": "Stationnement incitatif de Mortagne (Ampère)",
+    "lon": -73.4431207180023,
+    "lat": 45.5725173367783
+  },
+  {
+    "name": "Square du Petit-Prince (des Appalaches / Alexis-Nihon)",
+    "lon": -73.7079982459545,
+    "lat": 45.5143182492081
+  },
+  {
+    "name": "Parc Honoré-Mercier (Notre-Dame / Liébert)",
+    "lon": -73.5103563219309,
+    "lat": 45.5927525356831
+  },
+  {
+    "name": "de la Côte-Ste-Catherine / Decelles",
+    "lon": -73.6256369948387,
+    "lat": 45.5009410158851
+  },
+  {
+    "name": "Stationnement incitatif de Montarville (de Montarville)",
+    "lon": -73.4499935433269,
+    "lat": 45.6011635681891
+  },
+  {
+    "name": "Quai Yvon-Julien (Marie-Victorin / de Montarville)",
+    "lon": -73.4569203481078,
+    "lat": 45.6067180422438
+  },
+  {
+    "name": "Grenet / Poirier",
+    "lon": -73.6987540125847,
+    "lat": 45.5187192462323
+  },
+  {
+    "name": "Parc des Vétérans (des Vétérans / Broadway)",
+    "lon": -73.508194796741,
+    "lat": 45.631471921654
+  },
+  {
+    "name": "Gare Lachine (Sir George Simpson / 48e avenue)",
+    "lon": -73.7109178304672,
+    "lat": 45.4478213142801
+  },
+  {
+    "name": "Parc de l'Hôtel-de-Ville (Ste-Julie / Laurendeau)",
+    "lon": -73.4948467835784,
+    "lat": 45.6306860437673
+  },
+  {
+    "name": "Parc de Montréal-Est (Notre-Dame / David)",
+    "lon": -73.5098936408758,
+    "lat": 45.6131632321574
+  },
+  {
+    "name": "Centre récréatif Édouard-Rivet (Notre-Dame / Lesage)",
+    "lon": -73.4995215386152,
+    "lat": 45.628461580499
+  },
+  {
+    "name": "Jean-Paul-Vincent / Adoncour",
+    "lon": -73.4795775089606,
+    "lat": 45.5646764291021
+  },
+  {
+    "name": "Fernand-Lafontaine / Adoncour",
+    "lon": -73.483912,
+    "lat": 45.5512193
+  },
+  {
+    "name": "Industriel / Louis-J.-Lafortune",
+    "lon": -73.4552496671677,
+    "lat": 45.5818630642485
+  },
+  {
+    "name": "Lebrun / Bédard",
+    "lon": -73.4519621030267,
+    "lat": 45.5470644513283
+  },
+  {
+    "name": "Place Ville-Marie (Robert-Bourassa / René-Lévesque)",
+    "lon": -73.5682538151741,
+    "lat": 45.5021829099012
+  },
+  {
+    "name": "Irwin / Allard",
+    "lon": -73.6049048602581,
+    "lat": 45.448903429002
+  },
+  {
+    "name": "du Fort Saint-Louis / de la Perrière",
+    "lon": -73.4515401721001,
+    "lat": 45.6133300893846
+  },
+  {
+    "name": "de Mortagne / de Montarville",
+    "lon": -73.4360584616661,
+    "lat": 45.5914797727928
+  },
+  {
+    "name": "de Mortagne / Jean-Neveu",
+    "lon": -73.4494990110397,
+    "lat": 45.5692375210341
+  },
+  {
+    "name": "Hôpital Pierre-Boucher (Jacques-Cartier / Bourdon)",
+    "lon": -73.4576690196991,
+    "lat": 45.5365321029522
+  },
+  {
+    "name": "Lamarre / Lavallée",
+    "lon": -73.4859958291054,
+    "lat": 45.5337477043334
+  },
+  {
+    "name": "Parc Laurier (Laurier / Dubuc)",
+    "lon": -73.4737461805344,
+    "lat": 45.5336105475324
+  },
+  {
+    "name": "Parc St-Sacrement (des Seigneurs / St-Sacrement)",
+    "lon": -73.6395780444309,
+    "lat": 45.7023493432574
+  },
+  {
+    "name": "Théâtre du Vieux-Terrebonne (St-Pierre / des Braves)",
+    "lon": -73.6370312869713,
+    "lat": 45.6922330560455
+  },
+  {
+    "name": "Terminus de bus EXO (Côte de Terrebonne)",
+    "lon": -73.6540646553203,
+    "lat": 45.6978150375037
+  },
+  {
+    "name": "Gare LaSalle (Highlands)",
+    "lon": -73.6571357846424,
+    "lat": 45.4256126877579
+  },
+  {
+    "name": "Molson / William-Tremblay",
+    "lon": -73.5649607330561,
+    "lat": 45.5416028444354
+  },
+  {
+    "name": "Carrefour Angrignon (Angrignon / Newman)",
+    "lon": -73.6129454523325,
+    "lat": 45.4484340849271
+  },
+  {
+    "name": "Complexe Desjardins (St-Urbain / René-Lévesque)",
+    "lon": -73.56315059591,
+    "lat": 45.5078852068848
+  },
+  {
+    "name": "Parc St-Gabriel (Grand Trunk / Ropery)",
+    "lon": -73.5657231509686,
+    "lat": 45.4785457125189
+  },
+  {
+    "name": "Parc D.-E.-Joyal (Édouard / Windsor)",
+    "lon": -73.4739572461876,
+    "lat": 45.5007311346784
+  },
+  {
+    "name": "Logan / Lafayette",
+    "lon": -73.5066345986161,
+    "lat": 45.5165450228901
+  },
+  {
+    "name": "Parc Bariteau (Saint-Georges)",
+    "lon": -73.4948449488911,
+    "lat": 45.5071818503641
+  },
+  {
+    "name": "St-Charles / Montarville",
+    "lon": -73.5153676693972,
+    "lat": 45.5335557310391
+  },
+  {
+    "name": "Métro Longueuil - Université de Sherbrooke (du Terminus)",
+    "lon": -73.5201365826742,
+    "lat": 45.5233308452134
+  },
+  {
+    "name": "St-Laurent / de Chambly",
+    "lon": -73.504639035109,
+    "lat": 45.5398841503055
+  },
+  {
+    "name": "Beauregard / La Salle",
+    "lon": -73.4860880487031,
+    "lat": 45.5111267068893
+  },
+  {
+    "name": "Logan / Poupart",
+    "lon": -73.549507856369,
+    "lat": 45.5300499902393
+  },
+  {
+    "name": "Fullum / de Rouen",
+    "lon": -73.5589202400479,
+    "lat": 45.5322553624361
+  },
+  {
+    "name": "Sherbrooke / Frontenac",
+    "lon": -73.560796189131,
+    "lat": 45.5367322155334
+  },
+  {
+    "name": "St-Jean / Guillaume",
+    "lon": -73.5068191587925,
+    "lat": 45.5352485102035
+  },
+  {
+    "name": "Marquette / du Coteau-Rouge",
+    "lon": -73.4967632405824,
+    "lat": 45.5202233014582
+  },
+  {
+    "name": "Brébeuf / Curé-Poirier",
+    "lon": -73.483393257502,
+    "lat": 45.5268833083414
+  },
+  {
+    "name": "Place Charles-Le Moyne (St-Charles)",
+    "lon": -73.5195196746008,
+    "lat": 45.5250451247518
+  },
+  {
+    "name": "de l'Épée / Laurier",
+    "lon": -73.5984548554552,
+    "lat": 45.5169905543752
+  },
+  {
+    "name": "Alexandre-DeSève / Ontario",
+    "lon": -73.5605491697788,
+    "lat": 45.524378086614
+  },
+  {
+    "name": "de Gentilly / St-Jean",
+    "lon": -73.4994239919251,
+    "lat": 45.5324976138194
+  },
+  {
+    "name": "St-Dominique / du Mont-Royal",
+    "lon": -73.5857605934143,
+    "lat": 45.5205806236527
+  },
+  {
+    "name": "St-Patrick / Thomas-Keefer",
+    "lon": -73.5742729483263,
+    "lat": 45.4780115271338
+  },
+  {
+    "name": "Cégep Édouard-Montpetit (de Normandie)",
+    "lon": -73.4949821559803,
+    "lat": 45.5372460535766
+  },
+  {
+    "name": "Garnier / du Mont-Royal",
+    "lon": -73.5761762317452,
+    "lat": 45.5307559739825
+  },
+  {
+    "name": "Collège André-Grasset (Crémazie / Christophe-Colomb)",
+    "lon": -73.6321660038266,
+    "lat": 45.5509896497191
+  },
+  {
+    "name": "Henri-Julien / Émile-Journault",
+    "lon": -73.6434173583984,
+    "lat": 45.5453762512076
+  },
+  {
+    "name": "Roy / Saint-Laurent",
+    "lon": -73.575773900393,
+    "lat": 45.5156518219509
+  },
+  {
+    "name": "de Bordeaux / Gilford",
+    "lon": -73.5761676728725,
+    "lat": 45.5360904446712
+  },
+  {
+    "name": "Mackay / René-Lévesque",
+    "lon": -73.5746347904205,
+    "lat": 45.4946121337974
+  },
+  {
+    "name": "Fabre / Laurier",
+    "lon": -73.5825142916474,
+    "lat": 45.5345536927733
+  },
+  {
+    "name": "Ottawa / Young",
+    "lon": -73.5597785469326,
+    "lat": 45.4937090532742
+  },
+  {
+    "name": "Hodge / Laperrière",
+    "lon": -73.6650772206849,
+    "lat": 45.5136998390786
+  },
+  {
+    "name": "St-Laurent / Joliette",
+    "lon": -73.5132600693123,
+    "lat": 45.5289306003249
+  },
+  {
+    "name": "Desaulniers / Marquette",
+    "lon": -73.5104674752983,
+    "lat": 45.5246800353161
+  },
+  {
+    "name": "Clark / Laurier",
+    "lon": -73.5936803277764,
+    "lat": 45.5226115141797
+  },
+  {
+    "name": "de Gentilly / Roland-Therrien",
+    "lon": -73.4912418155091,
+    "lat": 45.5408601656494
+  },
+  {
+    "name": "Churchill / Empire",
+    "lon": -73.4867243049757,
+    "lat": 45.4921184460599
+  },
+  {
+    "name": "Marie / de Mont-Royal",
+    "lon": -73.483749991301,
+    "lat": 45.4972921179937
+  },
+  {
+    "name": "Mansfield / Sherbrooke",
+    "lon": -73.5751303658617,
+    "lat": 45.5030153352982
+  },
+  {
+    "name": "de la Gauchetière / St-Alexandre",
+    "lon": -73.5637417063845,
+    "lat": 45.502958938736
+  },
+  {
+    "name": "Plessis / Ontario",
+    "lon": -73.5610976815224,
+    "lat": 45.523593057451
+  },
+  {
+    "name": "Wolfe / Robin",
+    "lon": -73.5602007387297,
+    "lat": 45.519599088174
+  },
+  {
+    "name": "Métro Édouard-Montpetit (Vincent-d'Indy / du Mont-Royal)",
+    "lon": -73.6114883422852,
+    "lat": 45.5098845231074
+  },
+  {
+    "name": "Dorion / Ste-Catherine",
+    "lon": -73.5512566566467,
+    "lat": 45.5236013376632
+  },
+  {
+    "name": "St-Timothée / Ste-Catherine",
+    "lon": -73.5577013716829,
+    "lat": 45.5170563208812
+  },
+  {
+    "name": "Jean-d’Estrées / Notre-Dame",
+    "lon": -73.563911318779,
+    "lat": 45.4943902738859
+  },
+  {
+    "name": "Parc St-Patrick (St-Patrick / St-Columban)",
+    "lon": -73.5589931719369,
+    "lat": 45.4887078515095
+  },
+  {
+    "name": "Le Royer / St-Laurent",
+    "lon": -73.5542993061608,
+    "lat": 45.5059744502212
+  },
+  {
+    "name": "Hogan / Ontario",
+    "lon": -73.5511372983456,
+    "lat": 45.5353029956049
+  },
+  {
+    "name": "Collège Bois-de-Boulogne (Bois-de-Boulogne / Carrier)",
+    "lon": -73.6764745415167,
+    "lat": 45.5379787170598
+  },
+  {
+    "name": "Parc Howard (de l'Épée / de Liège)",
+    "lon": -73.6422838084764,
+    "lat": 45.5333769320332
+  },
+  {
+    "name": "St-Joseph / Lamoureux",
+    "lon": -73.3375465450899,
+    "lat": 45.5926031275661
+  },
+  {
+    "name": "N.-P. Lapierre / Armand-Frappier",
+    "lon": -73.3445889409813,
+    "lat": 45.5797819671258
+  },
+  {
+    "name": "du Fer-à-Cheval / des Hauts-Bois",
+    "lon": -73.3278948720727,
+    "lat": 45.5723191264875
+  },
+  {
+    "name": "Principale / Jean-Duceppe",
+    "lon": -73.3477182500428,
+    "lat": 45.5879072291935
+  },
+  {
+    "name": "Terminus Ste-Julie (Armand-Frappier)",
+    "lon": -73.3243342396054,
+    "lat": 45.5823115980749
+  },
+  {
+    "name": "Édouard-Montpetit / de Stirling",
+    "lon": -73.6148598790169,
+    "lat": 45.5073788871187
+  },
+  {
+    "name": "Métro Rosemont (de St-Vallier / Rosemont)",
+    "lon": -73.5975547786984,
+    "lat": 45.5318053622049
+  },
+  {
+    "name": "Parc Hector-Toe-Blake (du Sussex / René-Lévesque)",
+    "lon": -73.5808875561088,
+    "lat": 45.4891541027529
+  },
+  {
+    "name": "Parc Gabriel-Sagard (Jean-Talon / Sagard)",
+    "lon": -73.6038225889206,
+    "lat": 45.5514095713154
+  },
+  {
+    "name": "Métro Viau (Pierre-de-Coubertin / Viau)",
+    "lon": -73.5462259054839,
+    "lat": 45.562288149995
+  },
+  {
+    "name": "Hamilton / Jolicoeur",
+    "lon": -73.5974209756114,
+    "lat": 45.456040691693
+  },
+  {
+    "name": "Gare Montréal-Ouest (Coffee / Elmhurst)",
+    "lon": -73.6404347419739,
+    "lat": 45.4547498176679
+  },
+  {
+    "name": "de Kent / Hudson",
+    "lon": -73.6293169856072,
+    "lat": 45.5058412398175
+  },
+  {
+    "name": "Ste-Émilie / Sir-Georges-Etienne-Cartier",
+    "lon": -73.5850372210916,
+    "lat": 45.4730231835101
+  },
+  {
+    "name": "Calixa-Lavallée / Rachel",
+    "lon": -73.5716744557794,
+    "lat": 45.5277829924464
+  },
+  {
+    "name": "Charles-Biddle / Atwater",
+    "lon": -73.5752329816387,
+    "lat": 45.4791081221836
+  },
+  {
+    "name": "Molson / Beaubien",
+    "lon": -73.5913210809395,
+    "lat": 45.5497775089523
+  },
+  {
+    "name": "Roy / St-André",
+    "lon": -73.5704188700947,
+    "lat": 45.5215657129591
+  },
+  {
+    "name": "35e avenue / Beaubien",
+    "lon": -73.573074817723,
+    "lat": 45.5699964650328
+  },
+  {
+    "name": "Cité des Arts du Cirque (Paul-Boutet / Jarry)",
+    "lon": -73.6140096187592,
+    "lat": 45.5592188663914
+  },
+  {
+    "name": "St-Antoine / Jean-Paul Riopelle",
+    "lon": -73.5605896466768,
+    "lat": 45.5030478290986
+  },
+  {
+    "name": "Fabre / Villeray",
+    "lon": -73.6158120632172,
+    "lat": 45.5501436045321
+  },
+  {
+    "name": "Papineau / Émile-Journault",
+    "lon": -73.6335285412861,
+    "lat": 45.5599175338944
+  },
+  {
+    "name": "Ste-Famille / Sherbrooke",
+    "lon": -73.5707215060756,
+    "lat": 45.5100669320712
+  },
+  {
+    "name": "Place Valois (Valois / Ontario)",
+    "lon": -73.543126247896,
+    "lat": 45.5470175008423
+  },
+  {
+    "name": "Georges-Vanier / Notre-Dame",
+    "lon": -73.5719499578045,
+    "lat": 45.4850695706113
+  },
+  {
+    "name": "Marquette / des Carrières",
+    "lon": -73.5887056589127,
+    "lat": 45.5387230818472
+  },
+  {
+    "name": "Dandurand / de Lorimier",
+    "lon": -73.5841908305883,
+    "lat": 45.5408893478517
+  },
+  {
+    "name": "de la Porte de Québec / St-André",
+    "lon": -73.5505781,
+    "lat": 45.5132941
+  },
+  {
+    "name": "Parc Dakin (Kenilworth / Morrison)",
+    "lon": -73.6530089378357,
+    "lat": 45.5099653482178
+  },
+  {
+    "name": "12e avenue / St-Zotique",
+    "lon": -73.5893744234636,
+    "lat": 45.5568901679373
+  },
+  {
+    "name": "Bassin Peel (Smith / de la Commune)",
+    "lon": -73.5562723875046,
+    "lat": 45.4927225362334
+  },
+  {
+    "name": "de la Côte-des-Neiges / Remembrance",
+    "lon": -73.6057714197978,
+    "lat": 45.4955060154181
+  },
+  {
+    "name": "Collège Ahuntsic (St-Hubert / Émile-Journault)",
+    "lon": -73.6406020447612,
+    "lat": 45.5511894026755
+  },
+  {
+    "name": "Collège de Maisonneuve (Sherbrooke / Bourbonnière)",
+    "lon": -73.5546964220703,
+    "lat": 45.5514436442577
+  },
+  {
+    "name": "Wellington / Queen",
+    "lon": -73.5553441755474,
+    "lat": 45.4977037746907
+  },
+  {
+    "name": "de Courcelle / Acorn",
+    "lon": -73.5917846672237,
+    "lat": 45.4740086022919
+  },
+  {
+    "name": "Léon / Donck",
+    "lon": -73.6895003914833,
+    "lat": 45.5568882115609
+  },
+  {
+    "name": "Armand-Frappier / Louis-R.-Renaud",
+    "lon": -73.7344696372747,
+    "lat": 45.5547363547665
+  },
+  {
+    "name": "Thomas-Chapais / Notre-Dame",
+    "lon": -73.7457141280174,
+    "lat": 45.5420775620583
+  },
+  {
+    "name": "Métro Préfontaine (Moreau / Hochelaga)",
+    "lon": -73.5537427291274,
+    "lat": 45.5413135032853
+  },
+  {
+    "name": "Lahaie / Meunier",
+    "lon": -73.6859062314034,
+    "lat": 45.5682235690252
+  },
+  {
+    "name": "8e Avenue / 15e rue",
+    "lon": -73.6974907,
+    "lat": 45.5655972
+  },
+  {
+    "name": "Curé-Labelle / 77e Avenue",
+    "lon": -73.7378485500813,
+    "lat": 45.5381776861757
+  },
+  {
+    "name": "de Batiscan / Hameury",
+    "lon": -73.673409819603,
+    "lat": 45.5850862097158
+  },
+  {
+    "name": "des Prairies / du Pacifique",
+    "lon": -73.701146543026,
+    "lat": 45.5494208320092
+  },
+  {
+    "name": "de Blois / des Grandes-Piles",
+    "lon": -73.6826741695404,
+    "lat": 45.5892519980138
+  },
+  {
+    "name": "Sun Valley / de Sillery",
+    "lon": -73.7147775292396,
+    "lat": 45.5794717783341
+  },
+  {
+    "name": "Métro Jarry (Berri / Jarry)",
+    "lon": -73.6284881830216,
+    "lat": 45.5430694433822
+  },
+  {
+    "name": "Newman / Léger",
+    "lon": -73.6180197272643,
+    "lat": 45.4423746754694
+  },
+  {
+    "name": "du Souvenir / de l'Avenir",
+    "lon": -73.7204986810684,
+    "lat": 45.5624123262767
+  },
+  {
+    "name": "J J Joubert / Champfleury",
+    "lon": -73.6753141880035,
+    "lat": 45.5782267135374
+  },
+  {
+    "name": "Dufault / Lesage",
+    "lon": -73.6646980047226,
+    "lat": 45.6019451061697
+  },
+  {
+    "name": "Parc des Hirondelles (Bousquet / Patenaude)",
+    "lon": -73.6944624781609,
+    "lat": 45.5768271156921
+  },
+  {
+    "name": "Élodie-Boucher / Samson",
+    "lon": -73.7742475261257,
+    "lat": 45.5256395487005
+  },
+  {
+    "name": "Terminus de bus SRB Pie-IX (de la Concorde E / Rose-de-Lima)",
+    "lon": -73.6557206511498,
+    "lat": 45.6018788687823
+  },
+  {
+    "name": "du Souvenir / Le Corbusier",
+    "lon": -73.7265926599503,
+    "lat": 45.5604294194976
+  },
+  {
+    "name": "de la Concorde / Le Corbusier",
+    "lon": -73.7218625843525,
+    "lat": 45.5544346310236
+  },
+  {
+    "name": "Renaud / Vallières",
+    "lon": -73.7133331596851,
+    "lat": 45.5822554080961
+  },
+  {
+    "name": "de Périgueux / Ampère",
+    "lon": -73.7107636034489,
+    "lat": 45.5693610658453
+  },
+  {
+    "name": "Beauregard / Normandin",
+    "lon": -73.7662142515183,
+    "lat": 45.5595193466832
+  },
+  {
+    "name": "du Bas-du-Plateau-Ouimet / Ste-Rose",
+    "lon": -73.7890988588333,
+    "lat": 45.6125629099444
+  },
+  {
+    "name": "Gare Vimont (Bellerose O)",
+    "lon": -73.7424901127815,
+    "lat": 45.6039393163084
+  },
+  {
+    "name": "Parc Le Boutillier (Eliot)",
+    "lon": -73.7753927707672,
+    "lat": 45.5403229412535
+  },
+  {
+    "name": "Montgolfier / Notre-Dame",
+    "lon": -73.7807446722582,
+    "lat": 45.5336421848675
+  },
+  {
+    "name": "Industriel / Dagenais O",
+    "lon": -73.7511509656906,
+    "lat": 45.5978403222557
+  },
+  {
+    "name": "de la Renaissance / Honoré Mercier",
+    "lon": -73.7816157301131,
+    "lat": 45.6018412863056
+  },
+  {
+    "name": "Beaucourt / St-Elzéar",
+    "lon": -73.7238943576813,
+    "lat": 45.6063483242565
+  },
+  {
+    "name": "d'Olympia / Olivier-Chauveau",
+    "lon": -73.7432572831676,
+    "lat": 45.6114501906292
+  },
+  {
+    "name": "Thibault / d'Amay",
+    "lon": -73.7528930604458,
+    "lat": 45.6208186219017
+  },
+  {
+    "name": "de Naples / St-Elzéar O",
+    "lon": -73.7321501970291,
+    "lat": 45.6002679845781
+  },
+  {
+    "name": "Ste-Rose E / Soubirous",
+    "lon": -73.7542650103569,
+    "lat": 45.6297509787673
+  },
+  {
+    "name": "Aréna Martin-St-Louis (Sylvie / Lauzon)",
+    "lon": -73.8033762574196,
+    "lat": 45.5256638946768
+  },
+  {
+    "name": "Gare Ste-Rose (Ste-Rose E)",
+    "lon": -73.7657904624939,
+    "lat": 45.6254508908161
+  },
+  {
+    "name": "Parc Père-Vimont (de Palerme / Marc)",
+    "lon": -73.7326980382204,
+    "lat": 45.6172718416277
+  },
+  {
+    "name": "Gare Ste-Dorothée (Hector-Nadon / du Chemin-de-Fer)",
+    "lon": -73.862294331193,
+    "lat": 45.524444797145
+  },
+  {
+    "name": "Larivière / du Bord-de-l'Eau",
+    "lon": -73.794079720974,
+    "lat": 45.5179367712012
+  },
+  {
+    "name": "Parc Jarry (Dautry / de Lorne)",
+    "lon": -73.8171668350697,
+    "lat": 45.5231138601182
+  },
+  {
+    "name": "des Jacinthes / des Nénuphars",
+    "lon": -73.8355145444439,
+    "lat": 45.5266467527542
+  },
+  {
+    "name": "Hôtel de Ville (Chomedey / Cardinal)",
+    "lon": -73.7443059682846,
+    "lat": 45.550312747574
+  },
+  {
+    "name": "des Nénuphars / du Bord-de-l'Eau",
+    "lon": -73.8342968215511,
+    "lat": 45.5210392531589
+  },
+  {
+    "name": "André / de Rotterdam",
+    "lon": -73.7277567386627,
+    "lat": 45.5951490476168
+  },
+  {
+    "name": "de la Volière / du Chardonneret",
+    "lon": -73.7783405770824,
+    "lat": 45.5974215145042
+  },
+  {
+    "name": "des Rossignols / des Oiseaux",
+    "lon": -73.7720373272896,
+    "lat": 45.5911443588427
+  },
+  {
+    "name": "Parc Notre-Dame (Galipeau / Dufferin)",
+    "lon": -73.7814505398273,
+    "lat": 45.6228519209207
+  },
+  {
+    "name": "du Bord-de-l'Eau / Lafontaine",
+    "lon": -73.8499201835293,
+    "lat": 45.5235367010906
+  },
+  {
+    "name": "Parc Hôtel de Ville (de l'Hôtel-de-Ville / Principale)",
+    "lon": -73.8147380948067,
+    "lat": 45.5297970758209
+  },
+  {
+    "name": "Parc des Orioles (Le Corbusier / des Orioles)",
+    "lon": -73.7612809985876,
+    "lat": 45.5955488937523
+  },
+  {
+    "name": "Roland-Therrien / Jacques-Cartier",
+    "lon": -73.4624336474008,
+    "lat": 45.5329476150484
+  },
+  {
+    "name": "Faribault / de Chambly",
+    "lon": -73.4650525078905,
+    "lat": 45.5221925422517
+  },
+  {
+    "name": "Darveau / de Lyon",
+    "lon": -73.4628649708066,
+    "lat": 45.5140857413274
+  },
+  {
+    "name": "Roland-Therrien / Louise",
+    "lon": -73.4698365442819,
+    "lat": 45.5369645271304
+  },
+  {
+    "name": "Regent / Windsor",
+    "lon": -73.4642771538529,
+    "lat": 45.4934702679791
+  },
+  {
+    "name": "des Ormeaux / Mathieu",
+    "lon": -73.4566757735047,
+    "lat": 45.5199786513318
+  },
+  {
+    "name": "Sacré-Coeur / Gamache",
+    "lon": -73.4708539303574,
+    "lat": 45.5276316531556
+  },
+  {
+    "name": "Ste-Hélène / Papineau",
+    "lon": -73.4719748376028,
+    "lat": 45.5090858369948
+  },
+  {
+    "name": "Roberval / Roland-Therrien",
+    "lon": -73.4432043787274,
+    "lat": 45.5245019878065
+  },
+  {
+    "name": "Cuvillier / de Chambly",
+    "lon": -73.4432354197634,
+    "lat": 45.513024843178
+  },
+  {
+    "name": "Nielsen / Windsor",
+    "lon": -73.4678297396931,
+    "lat": 45.4963215238913
+  },
+  {
+    "name": "Charles / Grand Boulevard",
+    "lon": -73.4718323251946,
+    "lat": 45.4919706837154
+  },
+  {
+    "name": "Parc Gentilly Ouest (Belcourt / Bagot)",
+    "lon": -73.4550522081918,
+    "lat": 45.5333910300959
+  },
+  {
+    "name": "Gare Longueuil-Saint-Hubert (de l'Aéroport)",
+    "lon": -73.4309305902752,
+    "lat": 45.5084788694816
+  },
+  {
+    "name": "d'Iberville / Perrault",
+    "lon": -73.5052076634202,
+    "lat": 45.5269984055903
+  },
+  {
+    "name": "Parc Fernand-Bouffard (Duvernay / Bertrand)",
+    "lon": -73.5017878469262,
+    "lat": 45.5223831872701
+  },
+  {
+    "name": "Parc Michel-Chartrand (Adoncour / du Lac)",
+    "lon": -73.4731981810364,
+    "lat": 45.5429683474987
+  },
+  {
+    "name": "Parc Marquette (Nobert / Dollard)",
+    "lon": -73.4800530784196,
+    "lat": 45.5153885758825
+  },
+  {
+    "name": "Marché public de Longueuil (de la Savane)",
+    "lon": -73.4315622504983,
+    "lat": 45.5128424285716
+  },
+  {
+    "name": "Montarville / Beaubien",
+    "lon": -73.4718074556622,
+    "lat": 45.5191545643747
+  },
+  {
+    "name": "Empire / Régent",
+    "lon": -73.4777855873108,
+    "lat": 45.4847855341177
+  },
+  {
+    "name": "Ste-Hélène / Curé-Poirier",
+    "lon": -73.4913151618275,
+    "lat": 45.5154887816149
+  },
+  {
+    "name": "de la Commune / Nazareth",
+    "lon": -73.5533597646372,
+    "lat": 45.4935565842455
+  },
+  {
+    "name": "de la Commune / McGill",
+    "lon": -73.552750647068,
+    "lat": 45.4986336632122
+  },
+  {
+    "name": "Cavendish / Dr.-Frederick-Philips",
+    "lon": -73.7008552551924,
+    "lat": 45.4973653331708
+  },
+  {
+    "name": "Parc du Père-Marquette (de Bellechasse)",
+    "lon": -73.5949712991715,
+    "lat": 45.5395282716316
+  },
+  {
+    "name": "Métro Champ-de-Mars (Viger / Sanguinet)",
+    "lon": -73.5566859841674,
+    "lat": 45.5103491484294
+  },
+  {
+    "name": "Place des Montréalaises (St-Antoine)",
+    "lon": -73.5559837818801,
+    "lat": 45.5088250925434
+  },
+  {
+    "name": "Parc de Roxboro (11e Avenue / 9e Rue)",
+    "lon": -73.8035559654236,
+    "lat": 45.5059747047564
+  },
+  {
+    "name": "de Pierrefonds / Athéna",
+    "lon": -73.8226372003555,
+    "lat": 45.5056889766134
+  },
+  {
+    "name": "Fredmir / de Pierrefonds",
+    "lon": -73.8385158777237,
+    "lat": 45.5009028146249
+  },
+  {
+    "name": "Mairie d'arrondissement de Pierrefonds-Roxboro (St-Léon / de Pierrefonds)",
+    "lon": -73.848107457161,
+    "lat": 45.4949054387795
+  },
+  {
+    "name": "Esther-Blondin / de Pierrefonds",
+    "lon": -73.8582918047905,
+    "lat": 45.4859551886749
+  },
+  {
+    "name": "Parc du Château-Pierrefonds (de Pierrefonds / du Château-Pierrefonds)",
+    "lon": -73.893678188324,
+    "lat": 45.459423258699
+  },
+  {
+    "name": "Parc Nature du Cap-St-Jacques (Gouin O./ Pilon)",
+    "lon": -73.9183866977692,
+    "lat": 45.4618200343037
+  },
+  {
+    "name": "Cégep Gérald-Godin (Gouin)",
+    "lon": -73.8681462407112,
+    "lat": 45.4828598762857
+  },
+  {
+    "name": "St-Charles / De Pierrefonds",
+    "lon": -73.8756027817726,
+    "lat": 45.4691357779758
+  },
+  {
+    "name": "Plage du Parc-Nature du Cap Saint-Jacques (de la Plage / Service)",
+    "lon": -73.9404239614669,
+    "lat": 45.4623659280787
+  },
+  {
+    "name": "Bourbonnière / du Mont-Royal",
+    "lon": -73.560696244349,
+    "lat": 45.5536700407795
+  },
+  {
+    "name": "de la Commune / Berri",
+    "lon": -73.5501317260878,
+    "lat": 45.5106055391741
+  },
+  {
+    "name": "Denault / Claire-Jolicoeur",
+    "lon": -71.9153541652577,
+    "lat": 45.3887777311606
+  },
+  {
+    "name": "Parc Jacques-Cartier (Marcil / Jacques-Cartier Sud)",
+    "lon": -71.9179957267079,
+    "lat": 45.3976385833615
+  },
+  {
+    "name": "Galt Ouest / Belvédère Sud",
+    "lon": -71.8959721084866,
+    "lat": 45.3947540827051
+  },
+  {
+    "name": "Wellington Sud / Sanborn",
+    "lon": -71.8891744641678,
+    "lat": 45.3994775201898
+  },
+  {
+    "name": "Cégep de Sherbrooke (du Cégep / Terrill)",
+    "lon": -71.8847515015022,
+    "lat": 45.4112528095961
+  },
+  {
+    "name": "Galt Ouest / McManamy",
+    "lon": -71.9052740093503,
+    "lat": 45.3897117387113
+  },
+  {
+    "name": "Marché de la Gare (Belvédère Sud / de la Gare)",
+    "lon": -71.8965297518389,
+    "lat": 45.3968563228071
+  },
+  {
+    "name": "Veilleux / Dunant",
+    "lon": -71.8988232966694,
+    "lat": 45.3835301568098
+  },
+  {
+    "name": "Parc Lucien-Blanchard (de la Pointe / Cabana)",
+    "lon": -71.928194826487,
+    "lat": 45.3941551277715
+  },
+  {
+    "name": "Marcil / King Ouest",
+    "lon": -71.9111681636605,
+    "lat": 45.3982450348937
+  },
+  {
+    "name": "U. de Sherbrooke (Registrariat - Voie 3)",
+    "lon": -71.9287776947022,
+    "lat": 45.3797562922483
+  },
+  {
+    "name": "U. de Sherbrooke (École de musique - Voie 1)",
+    "lon": -71.9243949651718,
+    "lat": 45.3798504919649
+  },
+  {
+    "name": "Galt Ouest / Tétreault",
+    "lon": -71.9267705735001,
+    "lat": 45.387066070496
+  },
+  {
+    "name": "Queen-Victoria / de Portland",
+    "lon": -71.9017929164784,
+    "lat": 45.4033514150122
+  },
+  {
+    "name": "McManamy / Belvédère Sud",
+    "lon": -71.8955805059704,
+    "lat": 45.389545976023
+  },
+  {
+    "name": "LaRocque / de Mère-Teresa",
+    "lon": -71.8904150836534,
+    "lat": 45.3909355119907
+  },
+  {
+    "name": "Murray / du Conseil",
+    "lon": -71.8797098752293,
+    "lat": 45.4032395372236
+  },
+  {
+    "name": "de l'Ontario / Walton",
+    "lon": -71.9078100379738,
+    "lat": 45.4013939580799
+  },
+  {
+    "name": "Parc Adrien-Cambron (7e Avenue Nord / Zéphirin-Cormier)",
+    "lon": -71.8756409641537,
+    "lat": 45.4123356665051
+  },
+  {
+    "name": "Murray / Woodward",
+    "lon": -71.8766213115487,
+    "lat": 45.3981913585455
+  },
+  {
+    "name": "10e Avenue Nord / King Est",
+    "lon": -71.8726239912576,
+    "lat": 45.4084655588744
+  },
+  {
+    "name": "Wellington Nord / Meadow",
+    "lon": -71.8919192906651,
+    "lat": 45.4040436635645
+  },
+  {
+    "name": "de l'Ancienne-Carrière / de Kingston",
+    "lon": -71.9012565724916,
+    "lat": 45.3863826109512
+  },
+  {
+    "name": "Gillespie / King Ouest",
+    "lon": -71.8929425534043,
+    "lat": 45.399763960242
+  },
+  {
+    "name": "7e Avenue Sud / King Est",
+    "lon": -71.8757361825738,
+    "lat": 45.4076696227201
+  },
+  {
+    "name": "Parc Chénier (Albert / Pie-XII)",
+    "lon": -73.9000122249126,
+    "lat": 45.5678856689728
+  },
+  {
+    "name": "Parc Jean-Paul Beauchemin (15e Avenue / du Lac)",
+    "lon": -73.8922002911568,
+    "lat": 45.5339577543937
+  },
+  {
+    "name": "Mairie de St-Eustache (de l'Église / St-Louis)",
+    "lon": -73.8890304230154,
+    "lat": 45.5575857102983
+  },
+  {
+    "name": "Complexe Aquatique Saint-Eustache (Arthur-Sauvé)",
+    "lon": -73.8960009813309,
+    "lat": 45.5603400252923
+  },
+  {
+    "name": "Parc Boisé des Moissons (25e Avenue / 23e Avenue)",
+    "lon": -73.868468105793,
+    "lat": 45.5689761426217
+  },
+  {
+    "name": "Parc Clair Matin (St-Laurent)",
+    "lon": -73.8848496973515,
+    "lat": 45.5690897421889
+  },
+  {
+    "name": "Bibliothèque Guy-Bélisle (Arthur-Sauvé / de la Grande-Côte)",
+    "lon": -73.8865694962442,
+    "lat": 45.5607858358466
+  },
+  {
+    "name": "Parc du Centenaire (Grand-Moulin / du Lac)",
+    "lon": -73.8911837339401,
+    "lat": 45.5437738939219
+  },
+  {
+    "name": "Gare REM Deux-Montagnes (de Deux-Montagnes)",
+    "lon": -73.9120310358703,
+    "lat": 45.5445758120613
+  },
+  {
+    "name": "Parc Olympia (Guy / 11e Avenue)",
+    "lon": -73.9028955996036,
+    "lat": 45.5460543745925
+  },
+  {
+    "name": "Simard / Riverside",
+    "lon": -73.5002920031547,
+    "lat": 45.4792547324733
+  },
+  {
+    "name": "Parc Gordon (Desaulniers / Victoria)",
+    "lon": -73.5138612985611,
+    "lat": 45.5021285319441
+  },
+  {
+    "name": "Parc Olympique - Biodôme (Pierre-de-Coubertin)",
+    "lon": -73.5489419102669,
+    "lat": 45.5591456240767
+  },
+  {
+    "name": "INRS (Cartier O / Armand-Frappier)",
+    "lon": -73.7206743657589,
+    "lat": 45.5450841484476
+  },
+  {
+    "name": "Square Viger (Berri)",
+    "lon": -73.554608374925,
+    "lat": 45.5122043351515
+  },
+  {
+    "name": "Parc Jenkins (Jenkins / Skaniatarati)",
+    "lon": -73.6621338129044,
+    "lat": 45.4380471912902
+  },
+  {
+    "name": "de la Vérendrye / Dollard",
+    "lon": -73.6226490139961,
+    "lat": 45.4234706934356
+  },
+  {
+    "name": "Parc Maisonneuve - Chalet (Accès Sherbrooke)",
+    "lon": -73.5564976930618,
+    "lat": 45.5617090482854
+  },
+  {
+    "name": "Bennett / Pierre-de-Coubertin",
+    "lon": -73.5484993457794,
+    "lat": 45.5581728068413
+  },
+  {
+    "name": "Parc Leta-Graydon (Bouvier / Jacqueline-Sicotte)",
+    "lon": -73.6113917827606,
+    "lat": 45.4319866563824
+  },
+  {
+    "name": "St-Denis / Chabanel",
+    "lon": -73.6488407850266,
+    "lat": 45.5480670943052
+  },
+  {
+    "name": "Bennett / Ontario",
+    "lon": -73.5401022435326,
+    "lat": 45.5555510188871
+  },
+  {
+    "name": "Villeray / de Normanville",
+    "lon": -73.6185622216362,
+    "lat": 45.5471711196991
+  },
+  {
+    "name": "des Galeries d'Anjou / Bélanger",
+    "lon": -73.5627879202912,
+    "lat": 45.5972164086163
+  },
+  {
+    "name": "Parc Marguerite-Bourgeoys (Liverpool / Wellington)",
+    "lon": -73.5596488417286,
+    "lat": 45.47619292559
+  },
+  {
+    "name": "Bourret / Victoria",
+    "lon": -73.6345392465591,
+    "lat": 45.4932283153276
+  },
+  {
+    "name": "Côte-des-Neiges / Carlton",
+    "lon": -73.6338470131705,
+    "lat": 45.5017370482729
+  },
+  {
+    "name": "Métro Assomption (Chauveau / Assomption)",
+    "lon": -73.548056781292,
+    "lat": 45.5697666406318
+  },
+  {
+    "name": "Parc Leroux (Centrale / Alepin)",
+    "lon": -73.5967147350311,
+    "lat": 45.4344297701859
+  },
+  {
+    "name": "René-Lévesque / Berlioz",
+    "lon": -73.5376980900764,
+    "lat": 45.4672152285128
+  },
+  {
+    "name": "Gordon / Wellington",
+    "lon": -73.5669556260109,
+    "lat": 45.4610355436152
+  },
+  {
+    "name": "de la Gauchetière / de la Cathédrale",
+    "lon": -73.5679689795234,
+    "lat": 45.4980341129844
+  },
+  {
+    "name": "Victoria / Bouchette",
+    "lon": -73.6422318220139,
+    "lat": 45.4963004966917
+  },
+  {
+    "name": "Durocher / Bernard",
+    "lon": -73.6069446802139,
+    "lat": 45.5223151888262
+  },
+  {
+    "name": "Pie-XII / Beauséjour",
+    "lon": -73.909662142396,
+    "lat": 45.5631555003281
+  },
+  {
+    "name": "Industriel / Primeau",
+    "lon": -73.9212244749069,
+    "lat": 45.5699750598691
+  },
+  {
+    "name": "Hôtel-de-Ville / Viger",
+    "lon": -73.5575021803379,
+    "lat": 45.5095612215054
+  },
+  {
+    "name": "Parc Ignace-Bourget (de Montmagny / Newman)",
+    "lon": -73.6032745242665,
+    "lat": 45.4552945177741
+  },
+  {
+    "name": "Lionel-Groulx / Vinet",
+    "lon": -73.5762749612331,
+    "lat": 45.4846680031771
+  },
+  {
+    "name": "Place de la Fontaine / Berlioz",
+    "lon": -73.543770089791,
+    "lat": 45.463378819187
+  },
+  {
+    "name": "Benny / Sherbrooke",
+    "lon": -73.6264172569145,
+    "lat": 45.4648258280637
+  },
+  {
+    "name": "Parc des Gorilles (Beaubien / St-Urbain)",
+    "lon": -73.6108414829869,
+    "lat": 45.529300849025
+  },
+  {
+    "name": "René-Lévesque / de Lorimier",
+    "lon": -73.5470017792977,
+    "lat": 45.5240365854166
+  },
+  {
+    "name": "du Séminaire / Olier",
+    "lon": -73.5600918531418,
+    "lat": 45.4901296419648
+  },
+  {
+    "name": "Gare REM Grand-Moulin (9e avenue / du Lac)",
+    "lon": -73.8867631182075,
+    "lat": 45.5363434335347
+  },
+  {
+    "name": "de Maisonneuve / Mackay",
+    "lon": -73.5788453370787,
+    "lat": 45.4964313468789
+  },
+  {
+    "name": "Gaétan-Laberge / de l'Église",
+    "lon": -73.5624694079706,
+    "lat": 45.4632450802027
+  },
+  {
+    "name": "Rachel / Émile-Duployé",
+    "lon": -73.5697822273869,
+    "lat": 45.5299819847773
+  },
+  {
+    "name": "Parc du Mont-Royal (Remembrance)",
+    "lon": -73.6005940139376,
+    "lat": 45.499162977512
+  },
+  {
+    "name": "de l'Inspecteur / Notre-Dame",
+    "lon": -73.562327742593,
+    "lat": 45.4971166341997
+  }
+]

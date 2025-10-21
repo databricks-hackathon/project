@@ -1,0 +1,68 @@
+{
+    "problem": "BERRI-UQAM STATION IS CLOSED FOR MAINTENANCE.",
+    "stations": [
+      {
+        "lat": 45.528,
+        "lon": -73.5882,
+        "name": "Berri / Laurier",
+        "notes": "Only ~150 m from Berri‑UQAM entrance. With the metro closed, commuters will rely on bikes and this dock will quickly become full both for pickups and returns. Add extra bikes and a temporary dock‑expansion if possible. CRITICAL: Currently showing very low bike availability (7/19) with historical average of 11.7 bikes. Station is already under stress and will likely empty completely during peak hours. Weather conditions (10.4°C, 15.3 km/h wind) may reduce demand slightly but metro closure will override weather effects.",
+        "num_bikes_available": 7,
+        "num_bikes_capacity": 19,
+        "severity": "high"
+      },
+      {
+        "lat": 45.5228,
+        "lon": -73.5772,
+        "name": "Berri / Rachel",
+        "notes": "≈300 m south‑west of Berri‑UQAM, a primary alternative for riders heading to the university campus. Expect heavy return traffic in the morning and empty docks in the evening. Re‑balance bikes early and keep a reserve of bikes onsite. EMERGENCY: Currently at critically low levels (3/19 bikes) well below historical average of 5.6. This station will be completely overwhelmed and requires immediate bike redistribution and continuous monitoring.",
+        "num_bikes_available": 3,
+        "num_bikes_capacity": 19,
+        "severity": "high"
+      },
+      {
+        "lat": 45.5193,
+        "lon": -73.5693,
+        "name": "Berri / Cherrier",
+        "notes": "≈500 m north‑east, within a 5‑minute walk. Will see increased pickups, especially from students. Consider a short‑term redistribution of bikes from nearby lower‑traffic stations. POSITIVE: Currently well-stocked (25/39) and above historical average of 31.4, providing good buffer capacity. This station can serve as a redistribution source for more critical locations.",
+        "num_bikes_available": 25,
+        "num_bikes_capacity": 39,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5076,
+        "lon": -73.5518,
+        "name": "De la Commune / Place Jacques‑Cartier",
+        "notes": "Located on the pedestrian corridor between Berri‑UQAM and the Old Port. Cyclists will use this dock as a drop‑off point when the metro is unavailable. Monitor for imbalanced dock usage. CAPACITY ADVANTAGE: Large station (81 docks) with good availability (20 bikes) and substantial empty dock space (61). Can absorb significant return traffic but may need bike redistribution to maintain pickup availability.",
+        "num_bikes_available": 20,
+        "num_bikes_capacity": 81,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5063,
+        "lon": -73.5597,
+        "name": "Métro Place‑d'Armes (St‑Urbain / Viger)",
+        "notes": "≈600 m west of Berri‑UQAM, a historic centre hub. Expect a modest rise in bike traffic from tourists and workers. No immediate action needed but keep an eye on dock occupancy. CONCERN: Currently at moderate levels (6/19) which may become insufficient with increased demand from metro closure. Monitor closely for depletion.",
+        "num_bikes_available": 6,
+        "num_bikes_capacity": 19,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5,
+        "lon": -73.563,
+        "name": "Robert‑Bourassa / Berri",
+        "notes": "≈800 m east along Rue Berri; serves a mixed residential/commercial area. Slight uptick in demand is likely, but capacity should be sufficient. No urgent redistribution required. STABLE: Good availability (12/27) with balanced dock usage. Distance from Berri-UQAM limits impact but station should maintain current service levels.",
+        "num_bikes_available": 12,
+        "num_bikes_capacity": 27,
+        "severity": "low"
+      },
+      {
+        "lat": 45.5093,
+        "lon": -73.5624,
+        "name": "St‑Laurent / Pl. du Marché",
+        "notes": "Around 1 km east, a secondary catch‑all for commuters displaced from Berri‑UQAM. Minor impact; keep normal monitoring. WELL-STOCKED: Excellent availability (22/27) with minimal empty docks. Station is operating near capacity and well-positioned to handle overflow demand.",
+        "num_bikes_available": 22,
+        "num_bikes_capacity": 27,
+        "severity": "low"
+      }
+    ]
+  }
