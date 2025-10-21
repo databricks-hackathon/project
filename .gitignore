@@ -1,0 +1,4 @@
+be/test.py
+*.pyc
+be/.env
+.DS_Store
