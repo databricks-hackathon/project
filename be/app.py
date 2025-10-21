@@ -27,22 +27,35 @@ def get_problems():
 
 @app.route('/status')
 def get_stations():
-    fetch_stations = ask("""
-        NEWS ARTICLE: BERRI-UQAM STATION IS CLOSED FOR MAINTENANCE.
+    # Get news article from query parameter or request body
+    news_article = request.args.get('news_article')
+    
+    # If not found in query params, try to get from JSON body
+    if not news_article and request.is_json:
+        news_article = request.json.get('news_article')
+
+    print("NEWS ARTICLE: ", news_article)
+    
+    # Default news article if none provided
+    if not news_article:
+        news_article = "BERRI-UQAM STATION IS CLOSED FOR MAINTENANCE."
+    
+    fetch_stations = ask(f"""
+        NEWS ARTICLE: {news_article}
     
         give me the stations that are affected by this in quebec, montreal. add notes for each of the stations. format should be like this:
 
         [
-            {
+            {{
                 "name": "Station 1",
                 "severity": "", # can be low, medium, high - this is ranked based on how much the problem is affecting the station.
                 "notes": "Notes about the station such as how close it is to the station, what thep problems are, etc"
-            }
+            }}
         ]
     """)
     
-    return jsonify(predict('''
-        NEWS ARTICLE: BERRI-UQAM STATION IS CLOSED FOR MAINTENANCE.
+    return jsonify(predict(f'''
+        NEWS ARTICLE: {news_article}
 
         Below is the list of stations that are affected by the news article:
     ''' + fetch_stations + '''

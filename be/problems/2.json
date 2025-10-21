@@ -1,0 +1,59 @@
+{
+    "problem": "PROTEST BLOCKADE IN MONTREAL - Rue saint urban and rue st levesque has a blockade due to protest",
+    "stations": [
+      {
+        "lat": 45.5063,
+        "lon": -73.5597,
+        "name": "Métro Place‑d'Armes (St‑Urbain / Viger)",
+        "notes": "Main entrance sits on Rue Saint‑Urbain; the protest blockade blocks access to the station entrance and the sidewalk. Expect complete closure of the St‑Urbain entrance and possible delays for passengers entering/exiting the station. BIXI station has limited bike availability (32% capacity) which may worsen due to reduced accessibility from the protest.",
+        "num_bikes_available": 6,
+        "num_bikes_capacity": 19,
+        "severity": "high"
+      },
+      {
+        "lat": 45.5012,
+        "lon": -73.5608,
+        "name": "Métro Square‑Victoria‑OACI (St‑Urbain / St‑Jacques)",
+        "notes": "Located a block east of the Saint‑Urbain blockade. Pedestrian flow to the station is affected; some users will have to detour around the protest, adding 5‑10 min to their walk. BIXI station has moderate availability (55% capacity) and may see increased demand as people seek alternative transportation due to protest disruptions.",
+        "num_bikes_available": 11,
+        "num_bikes_capacity": 20,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5012,
+        "lon": -73.5705,
+        "name": "Métro McGill (McGill College / St‑Urbain)",
+        "notes": "Closest major station to Saint‑Urbain. The north‑side entrance on Rue Saint‑Urbain is likely blocked; staff may restrict entry and direct riders to the south‑side entrance on Sherbrooke. BIXI station has good availability (89% capacity) and could serve as a viable alternative for commuters avoiding the protest area.",
+        "num_bikes_available": 24,
+        "num_bikes_capacity": 27,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.516,
+        "lon": -73.5629,
+        "name": "Métro Berri‑UQAM (St‑Urbain / Berri)",
+        "notes": "A few blocks south of the protest. Pedestrian routes to the station may be slightly longer, but the station itself remains fully operational. BIXI station is nearly at capacity (93%) indicating high demand - may need restocking if protest drives additional users to this location.",
+        "num_bikes_available": 13,
+        "num_bikes_capacity": 14,
+        "severity": "low"
+      },
+      {
+        "lat": 45.5272,
+        "lon": -73.5867,
+        "name": "Métro Laurier (Rue Saint‑Lévesque & Rue Laurier)",
+        "notes": "Rue Saint‑Lévesque runs adjacent to the Laurier‑McDonald area; the protest blockage on Saint‑Lévesque will affect the main sidewalk entrance of Laurier station, causing crowding at the secondary entrance on Saint‑Urbain. BIXI station has moderate availability (71% capacity) but may experience increased demand from diverted foot traffic.",
+        "num_bikes_available": 15,
+        "num_bikes_capacity": 21,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5202,
+        "lon": -73.5795,
+        "name": "Métro Laval / Rachel (Rachel / Laval)",
+        "notes": "Located a short distance east of Rue Saint‑Lévesque; while not directly blocked, foot traffic may be diverted through this station, increasing demand slightly during peak hours. BIXI station has low availability (26% capacity) and may need restocking, especially if protest increases usage in this area.",
+        "num_bikes_available": 6,
+        "num_bikes_capacity": 23,
+        "severity": "low"
+      }
+    ]
+  }
