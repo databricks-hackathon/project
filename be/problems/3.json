@@ -1,0 +1,41 @@
+{
+    "problem": "FLOODING IN MONTREAL - McGill station is closed due to flooding of the underground tunnel",
+    "stations": [
+      {
+        "lat": 45.4986,
+        "lon": -73.5528,
+        "name": "McGill (Green line)",
+        "notes": "Station closed due to flooding of the underground tunnel. No entry/exit, elevators and stairs out of service. All Green‑line trains terminate before reaching this point; a shuttle bus is running between Guy‑Concordia and Place‑des‑Arts. Expect zero availability for riders. BIXI IMPACT: Multiple nearby BIXI stations available as alternatives - 'de la Commune / McGill' (27 bikes/56 capacity), 'McGill / Wellington' (4 bikes/30 capacity), 'McGill / Place d'Youville' (26 bikes/29 capacity), and 'des Récollets / McGill' (10 bikes/23 capacity). Weather conditions favorable for cycling (10.4°C, feels like 10.4°C). Expect high demand at these BIXI stations.",
+        "num_bikes_available": 0,
+        "num_bikes_capacity": 0,
+        "severity": "high"
+      },
+      {
+        "lat": 45.4897,
+        "lon": -73.5663,
+        "name": "Guy‑Concordia (Green line)",
+        "notes": "Nearest open metro (as reported). Expected to see a surge of passengers diverting from McGill. Keep an eye on dock availability; consider adding temporary extra docks or staffing. Shuttle bus from McGill connects here. BIXI IMPACT: Nearby 'Guy / Barré' station currently has only 6 bikes available out of 27 capacity (22% availability) - critically low stock. With increased foot traffic from metro closure, this station will likely be depleted quickly. Immediate restocking recommended. Weather conditions support cycling demand.",
+        "num_bikes_available": 6,
+        "num_bikes_capacity": 27,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5082,
+        "lon": -73.5688,
+        "name": "Place‑des‑Arts (Green line)",
+        "notes": "Western side of the closed segment. Trains from Angrignon terminate here; passengers from McGill heading west must alight at Place‑des‑Arts and use shuttle or walk. Likely to experience increased crowding on platforms and at nearby bus connections. BIXI IMPACT: 'Métro Place-des-Arts' BIXI station has good availability (19 bikes/27 capacity, 70% stocked). This station is well-positioned to handle overflow demand from stranded passengers. Monitor closely as demand may spike during peak hours.",
+        "num_bikes_available": 19,
+        "num_bikes_capacity": 27,
+        "severity": "medium"
+      },
+      {
+        "lat": 45.5122,
+        "lon": -73.5546,
+        "name": "Berri‑UQAM (Green line)",
+        "notes": "Although still operational, the station may experience higher transfer traffic as riders look for alternative routes (Orange line, Yellow line). Monitor for occasional overcrowding, especially during peak hours. BIXI IMPACT: Multiple BIXI stations in vicinity with varying availability - 'Square Viger (Berri)' (16 bikes/27 capacity), 'Berri / de Maisonneuve' (5 bikes/23 capacity - low stock), 'Berri / Cherrier' (29 bikes/39 capacity - excellent availability). Overall network can handle increased demand, but monitor 'Berri / de Maisonneuve' for potential depletion.",
+        "num_bikes_available": 16,
+        "num_bikes_capacity": 27,
+        "severity": "low"
+      }
+    ]
+  }

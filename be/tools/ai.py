@@ -67,7 +67,10 @@ def predict(question: str) -> str:
     response_text = result["output"][0]["content"][0]["text"]
 
     # get the ```json ... ``` part
-    json_part = response_text.split("```json")[1].split("```")[0]
+    try:
+        json_part = response_text.split("```json")[1].split("```")[0]
+    except:
+        return response_text
     
     return json.loads(json_part)
 
